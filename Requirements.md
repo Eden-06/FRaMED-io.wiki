@@ -14,7 +14,7 @@ Functional (F):
 4. toolkit palette view (changeable)
 5. configuration context menu (rightclick, context buttons, etc.)
 
-Non-Functional (E):
+Non-Functional (N):
 1. Framework provides a stable API (avoid breaking changes)
 2. Framework will be supported for around 5 years
 3. Framework is open-source and licensed to use for research and teaching
