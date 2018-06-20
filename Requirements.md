@@ -18,3 +18,4 @@ Non-Functional (N):
 1. Framework provides a stable API (avoid breaking changes)
 2. Framework will be supported for around 5 years
 3. Framework is open-source and licensed to use for research and teaching
+4. Framework should support modular definition of language features
