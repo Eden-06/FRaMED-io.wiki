@@ -8,11 +8,12 @@ Elements (E):
 5. Configuration editor (with validity verification)
 
 Functional (F):
-1. step into groups (in the same editor and maybe open in new editor)
-2. adaptable edit policies to disable some features (e.g. creating a relation between two classes)
-3. relations between relations
-4. toolkit palette view (changeable)
-5. configuration context menu (rightclick, context buttons, etc.)
+1. Step into groups (in the same editor and maybe open in new editor)
+2. Adaptable edit policies to disable some features (e.g. creating a relation between two classes)
+3. Relations between relations
+4. Toolkit palette view (changeable)
+5. Configuration context menu (rightclick, context buttons, etc.)
+6. Support Undo and Redo of editor actions
 
 Non-Functional (N):
 1. Framework provides a stable API (avoid breaking changes)
