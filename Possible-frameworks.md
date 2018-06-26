@@ -40,3 +40,13 @@
 - Does not have any dependencies
 - Supports offline editing
 - Does not have graphical restrainments
+
+## StarUML v3
+- Not open source
+- Similar to an electron app
+
+## StarUML v1
+- Open source (GPL)
+- Pascal
+
+## JointJS
