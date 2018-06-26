@@ -1,7 +1,7 @@
 # Requirements comparison
 
-| Framework                          | GoJS                     | MxGraph    | SVGjs  |
-| ---------------------------------- | ------------------------ | ---------- | ------ |
+| Framework                          | GoJS                     | MxGraph    | SVGjs  | StarUML | jsPlumb
+| ---------------------------------- | ------------------------ | ---------- | ------ | ------- | -------
 | License                            | proprietary              | Apache-2.0 | MIT    |
 ||
 | E1 (*uml like support*)            | yes                      | yes        | custom |
