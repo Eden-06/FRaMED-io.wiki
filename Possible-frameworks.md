@@ -1,26 +1,26 @@
 # Requirements comparison
 
-| Framework                          | GoJS                     | MxGraph    |
-| ---------------------------------- | ------------------------ | ---------- |
-| License                            | proprietary              | Apache-2.0 |
+| Framework                          | GoJS                     | MxGraph    | SVGjs  |
+| ---------------------------------- | ------------------------ | ---------- | ------ |
+| License                            | proprietary              | Apache-2.0 | MIT    |
 ||
-| E1 (*uml like support*)            | yes                      | yes        |
-| E2 (*groups*)                      | yes                      | yes        |
-| E3 (*named relations*)             | yes                      | yes        |
-| E4 (*styleable relations*)         | yes                      | yes        |
-| E5 (*configuration editor*)        | no                       | no         |
+| E1 (*uml like support*)            | yes                      | yes        | custom |
+| E2 (*groups*)                      | yes                      | yes        | custom |
+| E3 (*named relations*)             | yes                      | yes        | custom |
+| E4 (*styleable relations*)         | yes                      | yes        | custom |
+| E5 (*configuration editor*)        | custom                   | custom     | custom |
 ||
-| F1 (*step into groups*)            | no                       | no         |
-| F2 (*edit policy*)                 |                          |            |
-| F3 (*relations between relations*) | no                       | no         |
-| F4 (*toolkit palette*)             | yes                      | yes        |
-| F5 (*context menu*)                | yes                      | yes        |
-| F6 (*undo / redo*)                 | yes                      | yes        |
+| F1 (*step into groups*)            | no                       | no         | custom |
+| F2 (*edit policy*)                 | costom                   | custom     | custom |
+| F3 (*relations between relations*) | no                       | no         | custom |
+| F4 (*toolkit palette*)             | yes                      | yes        | custom |
+| F5 (*context menu*)                | yes                      | yes        | custom |
+| F6 (*undo / redo*)                 | yes                      | yes        | custom |
 ||
-| N1 (*stable API*)                  | yes                      | yes        |
-| N2 (*min. 5 years support*)        | yes (commercial version) | yes        |
-| N3 (*open source*)                 | no                       | yes        |
-| N4 (*modular definations*)         |                          |            |
+| N1 (*stable API*)                  | yes                      | yes        | yes    |
+| N2 (*min. 5 years support*)        | yes (commercial version) | yes        | yes    |
+| N3 (*open source*)                 | no                       | yes        | yes    |
+| N4 (*modular definations*)         |                          |            | custom |
 
 # Comments
 
@@ -36,3 +36,7 @@
 - Supports offline editing
 - Used by [draw.io](https://www.draw.io/)
 
+## SVGjs ([svgjs.com](http://svgjs.com/))
+- Does not have any dependencies
+- Supports offline editing
+- Does not have graphical restrainments
