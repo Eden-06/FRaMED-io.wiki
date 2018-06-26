@@ -2,7 +2,7 @@
 
 | Framework                          | GoJS                     | MxGraph    | SVGjs  | StarUML | jsPlumb
 | ---------------------------------- | ------------------------ | ---------- | ------ | ------- | -------
-| License                            | proprietary              | Apache-2.0 | MIT    |
+| License                            | proprietary              | Apache-2.0 | MIT    | ?       | proprietary or MIT
 ||
 | E1 (*uml like support*)            | yes                      | yes        | custom |
 | E2 (*groups*)                      | yes                      | yes        | custom |
