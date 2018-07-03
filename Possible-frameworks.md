@@ -4,7 +4,7 @@
 | ---------------------------------- | ------------------------ | ---------- | ------ | -------     | -------
 | License                            | proprietary              | Apache-2.0 | MIT    | proprietary | MIT
 ||
-| E1 (*uml like support*)            | yes                      | yes        | custom | no          | no
+| E1 (*uml like support*)            | yes                      | yes        | custom | yes         | yes
 | E2 (*groups*)                      | yes                      | yes        | custom | yes         | yes
 | E3 (*named relations*)             | yes                      | yes        | custom | yes         | yes
 | E4 (*styleable relations*)         | yes                      | yes        | custom | yes         | yes
