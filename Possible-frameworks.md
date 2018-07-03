@@ -12,7 +12,7 @@
 ||
 | F1 (*step into groups*)            | no                       | no         | custom | work-around | work-around
 | F2 (*edit policy*)                 | costom                   | custom     | custom | yes         | yes
-| F3 (*relations between relations*) | no                       | no         | custom | no          | no
+| F3 (*relations between relations*) | no                       | no         | custom | yes         | yes
 | F4 (*toolkit palette*)             | yes                      | yes        | custom | yes         | yes
 | F5 (*context menu*)                | yes                      | yes        | custom | no          | no
 | F6 (*undo / redo*)                 | yes                      | yes        | custom | yes         | yes
@@ -40,6 +40,12 @@
 - Does not have any dependencies
 - Supports offline editing
 - Does not have graphical restrainments
+
+## jsPlumb([homepage](https://jsplumbtoolkit.com/))
+- Supports many shapes
+- Amazing features
+- Supports zooming
+- Supports raltaions between relations
 
 ## StarUML v3
 - Not open source
