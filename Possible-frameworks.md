@@ -10,17 +10,17 @@
 | E4 (*styleable relations*)         | yes                      | yes        | custom | yes         | yes
 | E5 (*configuration editor*)        | custom                   | custom     | custom | yes         | no
 ||
-| F1 (*step into groups*)            | no                       | no         | custom | work-around --
-| F2 (*edit policy*)                 | costom                   | custom     | custom |
-| F3 (*relations between relations*) | no                       | no         | custom |
-| F4 (*toolkit palette*)             | yes                      | yes        | custom |
-| F5 (*context menu*)                | yes                      | yes        | custom |
-| F6 (*undo / redo*)                 | yes                      | yes        | custom |
+| F1 (*step into groups*)            | no                       | no         | custom | work-around | work-around
+| F2 (*edit policy*)                 | costom                   | custom     | custom | yes         | yes
+| F3 (*relations between relations*) | no                       | no         | custom | no          | no
+| F4 (*toolkit palette*)             | yes                      | yes        | custom | yes         | yes
+| F5 (*context menu*)                | yes                      | yes        | custom | no          | no
+| F6 (*undo / redo*)                 | yes                      | yes        | custom | yes         | yes
 ||
-| N1 (*stable API*)                  | yes                      | yes        | yes    |
-| N2 (*min. 5 years support*)        | yes (commercial version) | yes        | yes    |
-| N3 (*open source*)                 | no                       | yes        | yes    |
-| N4 (*modular definations*)         |                          |            | custom |
+| N1 (*stable API*)                  | yes                      | yes        | yes    | yes         | yes
+| N2 (*min. 5 years support*)        | yes (commercial version) | yes        | yes    | yes         | yes
+| N3 (*open source*)                 | no                       | yes        | yes    | no          | yes
+| N4 (*modular definations*)         |                          |            | custom |             |
 
 # Comments
 
