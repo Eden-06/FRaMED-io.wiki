@@ -56,3 +56,6 @@
 - Pascal
 
 ## JointJS
+
+## diagram-js ([github.com](https://github.com/bpmn-io/diagram-js))
+- Used by [bpmn.io](https://bpmn.io/)
