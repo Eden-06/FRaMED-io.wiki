@@ -1,6 +1,6 @@
 # Requirements comparison
 
-| Framework                          | GoJS                     | MxGraph    | SVGjs  | jsPlumb
+| Framework                          | GoJS                     | MxGraph    | SVGjs  | jsPlumb     | jsPlumb
 | ---------------------------------- | ------------------------ | ---------- | ------ | -------
 | License                            | proprietary              | Apache-2.0 | MIT    | proprietary | MIT
 ||
