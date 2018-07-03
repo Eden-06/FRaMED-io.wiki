@@ -1,16 +1,16 @@
 # Requirements comparison
 
-| Framework                          | GoJS                     | MxGraph    | SVGjs  | StarUML | jsPlumb
-| ---------------------------------- | ------------------------ | ---------- | ------ | ------- | -------
-| License                            | proprietary              | Apache-2.0 | MIT    | ?       | proprietary or MIT
+| Framework                          | GoJS                     | MxGraph    | SVGjs  | jsPlumb
+| ---------------------------------- | ------------------------ | ---------- | ------ | -------
+| License                            | proprietary              | Apache-2.0 | MIT    | proprietary | MIT
 ||
-| E1 (*uml like support*)            | yes                      | yes        | custom |
-| E2 (*groups*)                      | yes                      | yes        | custom |
-| E3 (*named relations*)             | yes                      | yes        | custom |
-| E4 (*styleable relations*)         | yes                      | yes        | custom |
-| E5 (*configuration editor*)        | custom                   | custom     | custom |
+| E1 (*uml like support*)            | yes                      | yes        | custom | no          | no
+| E2 (*groups*)                      | yes                      | yes        | custom | yes         | yes
+| E3 (*named relations*)             | yes                      | yes        | custom | yes         | yes
+| E4 (*styleable relations*)         | yes                      | yes        | custom | yes         | yes
+| E5 (*configuration editor*)        | custom                   | custom     | custom | yes         | no
 ||
-| F1 (*step into groups*)            | no                       | no         | custom |
+| F1 (*step into groups*)            | no                       | no         | custom | work-around --
 | F2 (*edit policy*)                 | costom                   | custom     | custom |
 | F3 (*relations between relations*) | no                       | no         | custom |
 | F4 (*toolkit palette*)             | yes                      | yes        | custom |
