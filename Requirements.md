@@ -21,6 +21,8 @@ Non-Functional (N):
 3. Framework is open-source and licensed to use for research and teaching
 4. Framework should support modular definition of language features
 
+---
+
 Extended (X):
 1. Req. [F1] -> should also support a flat representation
 2. Views on parts of the model
