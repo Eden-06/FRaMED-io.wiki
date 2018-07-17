@@ -20,3 +20,12 @@ Non-Functional (N):
 2. Framework will be supported for around 5 years
 3. Framework is open-source and licensed to use for research and teaching
 4. Framework should support modular definition of language features
+
+Extended (X):
+1. Req. [F1] -> should also support a flat representation
+2. Views on parts of the model
+3. A switch for a specific feature/toolkit set when creating a new model
+4. File handling: save, load, import, export, CROM export, PDF export (with model info)
+5. Model templates (kinda like ".potx" for MS presentations)
+6. IDE comfort features support (highlighting of paths/types/errors, missing parts, auto completion, ...)
+7. General usability (accounts, cloud storage, ...)
