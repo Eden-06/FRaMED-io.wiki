@@ -24,9 +24,9 @@
   * file handling (save, load, export, esp. PDF)
   * templates for "core models" as adaptation starting point -> base for new models (instead of greenfield approach)
   * model views: different (graphical) representations for the same underlying model -> no different data; defined by the users' needs
-  * meta data for models and views
+  * metadata for models and views
   * separation of CROM and BROS feature sets for model creation
-  * IDE comfort features (error highlighting, auto completion, minimap)
+  * IDE comfort features (error highlighting, auto-completion, minimap)
   * general server usability
 * introduction into BROS and its concepts (with mapping on new requirements)
 * user interface analysis
