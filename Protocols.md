@@ -1,6 +1,6 @@
 # Protocols of the meetings
 
-## Protocol of the Meeting 17.7.2018
+## 17.07.2018
 
 * Create an UML class diagram editor with the following functionality
     * [x] Create and remove classes
@@ -14,7 +14,7 @@
 * Think about useful user interactions for the editor
 * Refine your architecture to support modular development
     
-## Protocol of the Meeting 24.07.2018
+## 24.07.2018
 
 ### Notes
 
