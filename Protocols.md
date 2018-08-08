@@ -39,14 +39,46 @@
 
 ### Todos (2-3 weeks)
 * complete previous todos
-* extending the functionality of the UML editor
+* extending the functionality of the UML editor, part I
   * relationships
-    * [ ] different types
-    * [ ] names, multiplicities
-    * [ ] directed and undirected
+    * [x] different types
+    * [x] names, multiplicities
+    * [x] directed and undirected
     * [ ] drag-drop of anchor points
   * entities
     * [ ] different types
   * configuration
     * [ ] change element type at runtime
-    * [ ] add (graphically hidden) data to elements: a comment box (for demonstrating purposes) which is only available via sidebar/floating edit window/...
+    * [x] (graphically hidden) data within elements
+
+## 07.08.2018
+
+### Notes
+
+* presentation of new UML features
+* another introduction into BROS
+* feasibility talk about:
+  * reuse of elements in different views
+  * cutting lines
+  * background: fixed, zoom, snap of elements, infinite size
+
+### Todos (1-3 weeks)
+* previous todos:
+  * [ ] drag-drop of relationship anchor points
+  * [ ] creating a relationship type at runtime
+  * [ ] editable multiplicity with suggested presets
+* extending the functionality of the UML editor, part II
+  * general
+    * [ ] element type change at runtime
+    * [ ] suggest presets when creating new elements
+    * [ ] multi-selection of elements
+      * [ ] drag-drop
+      * [ ] editing of shared property fields
+    * [ ] drag-drop of elements into another element (e.g., class into package)
+      * [ ] (_bonus_) flat representation support with package resizing
+    * [ ] metadata for root diagram
+  * relationships
+    * [ ] properties available in the sidebar
+    * [ ] change relationship source and target at runtime, incl. "swap" button
+    * [ ] relationship labels (name, multipl.) above or to the right of the line, able to be moved by the user
+    * [ ] (_brainstorming_) small arcs at edge overlap
