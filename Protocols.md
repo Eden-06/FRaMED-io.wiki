@@ -64,21 +64,40 @@
 
 ### Todos (1-3 weeks)
 * previous todos:
-  * [ ] drag-drop of relationship anchor points
-  * [ ] creating a relationship type at runtime
-  * [ ] editable multiplicity with suggested presets
+  * [x] drag-drop of relationship anchor points
+  * [x] creating a relationship type at runtime
+  * [x] editable multiplicity
+    * [ ] suggested presets
 * extending the functionality of the UML editor, part II
   * general
-    * [ ] element type change at runtime
+    * [x] element type change at runtime
     * [ ] suggest presets when creating new elements
-    * [ ] multi-selection of elements
-      * [ ] drag-drop
-      * [ ] editing of shared property fields
+    * [x] multi-selection of elements
+      * [x] drag-drop
     * [ ] drag-drop of elements into another element (e.g., class into package)
-      * [ ] (_bonus_) flat representation support with package resizing
-    * [ ] metadata for root diagram
+      * [ ] ~(_bonus_) flat representation support with package resizing~
+      * [ ] show iconized/visual representation of the inner elements
+    * [ ] add metadata for root diagram (Author, Contributors, Creation-Date, Modify-Date, Metric-Example: # of Elements)
   * relationships
-    * [ ] properties available in the sidebar
-    * [ ] change relationship source and target at runtime, incl. "swap" button
-    * [ ] relationship labels (name, multipl.) above or to the right of the line, able to be moved by the user
-    * [ ] (_brainstorming_) small arcs at edge overlap
+    * [x] properties available in the sidebar
+    * [x] change relationship source and target at runtime, incl. "swap" button
+    * [x] relationship labels (name, multipl.) above or to the right of the line, able to be moved by the user
+    * [x] (_brainstorming_) small arcs at edge overlap (_-> far future_)
+
+
+## 07.08.2018
+
+### Notes
+* info about current state
+
+### Todos
+* finish previous todos
+  * [ ] suggest presets when creating new elements and for multiplicities
+  * [ ] drag-drop of elements into another element (e.g., class into package)
+    * [ ] ~(_bonus_) flat representation support with package resizing~
+    * [ ] show iconized/visual representation of the inner elements
+  * [ ] add metadata for root diagram (Author, Contributors, Creation-Date, Modify-Date, Metric-Example: # of Elements)
+* new
+  * [ ] try drawing of "return events": bubbles at the edge of a package (view from outside) and at the left of a drawing canvas inside the package (when stepped in)
+  * [ ] a package-to-package relationship
+  * [ ] a "class-in-package"-to-"class-in-another-package" relationship (inheritance)
