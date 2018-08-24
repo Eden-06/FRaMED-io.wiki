@@ -85,7 +85,7 @@
     * [x] (_brainstorming_) small arcs at edge overlap (_-> far future_)
 
 
-## 07.08.2018
+## 14.08.2018
 
 ### Notes
 * info about current state
@@ -102,6 +102,5 @@
   * [ ] a package-to-package relationship
   * [ ] a "class-in-package"-to-"class-in-another-package" relationship (inheritance)
 
-## 07.08.2018
-
-skipped
+## 23.08.2018
+_skipped_
