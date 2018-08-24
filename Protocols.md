@@ -101,3 +101,7 @@
   * [ ] try drawing of "return events": bubbles at the edge of a package (view from outside) and at the left of a drawing canvas inside the package (when stepped in)
   * [ ] a package-to-package relationship
   * [ ] a "class-in-package"-to-"class-in-another-package" relationship (inheritance)
+
+## 07.08.2018
+
+skipped
