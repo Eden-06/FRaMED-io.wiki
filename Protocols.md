@@ -104,3 +104,21 @@
 
 ## 23.08.2018
 _skipped_
+
+## 25.09.2018
+
+### Notes
+* discussion about editor architecture (domain model, link model, picto model)
+* sum up of the last weeks
+
+### Todos
+* previous
+  * [ ] suggest presets when creating new elements and for multiplicities
+  * [ ] drag-drop of elements into another element (e.g., class into package)
+    * [ ] show iconized/visual representation of the inner elements
+  * [ ] add metadata for root diagram (Author, Contributors, Creation-Date, Modify-Date, Metric-Example: # of Elements)
+  * [ ] try drawing of "return events": bubbles at the edge of a package (view from outside) and at the left of a drawing canvas inside the package (when stepped in)
+  * [ ] a package-to-package relationship
+  * [ ] a "class-in-package"-to-"class-in-another-package" relationship (inheritance)
+* new
+  * [ ] relationships from return events to everything else
