@@ -122,3 +122,29 @@ _skipped_
   * [ ] a "class-in-package"-to-"class-in-another-package" relationship (inheritance)
 * new
   * [ ] relationships from return events to everything else
+
+
+## 04.10.2018
+
+### Notes
+* architecture discussion
+* persistency with JSON
+* tasks done:
+  * [x] suggest presets when creating new elements and for multiplicities
+  * [x] add metadata for root diagram (Author, Contributors, Creation-Date, Modify-Date, Metric-Example: # of Elements)
+  * [x] try drawing of "return events"
+
+### Todos
+* previous
+  * [ ] drag-drop of elements into another element (e.g., class into package)
+    * [ ] show iconized/visual representation of the inner elements
+  * [ ] a package-to-package relationship
+    * [ ] a "class-in-package"-to-"class-in-another-package" relationship (inheritance)
+  * [ ] ~relationships from return events to/from roles and packages/compartments~
+* new
+  * [ ] event handling
+    * [ ] return events: draw them at package/compartment edge when stepped out
+    * [ ] "create" & "destroy" relationships:
+      * [ ] events to/from roles
+      * [ ] events to/from packages
+  * [ ] backend: linker & edit policies
