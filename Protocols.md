@@ -148,3 +148,32 @@ _skipped_
       * [ ] events to/from roles
       * [ ] events to/from packages
   * [ ] backend: linker & edit policies
+
+## 09.10.2018
+
+### Notes
+* **supervisor note**: Please write down which task you are doing (may differ from the concrete list), what you are working on, the progress you have made and/or what the problems are.
+* general outlook
+* "sharpening" of the goals
+* main tasks done:
+  * [x] backend: linker & edit policies
+  * [x] persistency
+  * [x] initial undo/redo
+
+### Todos
+* previous
+  * [ ] drag-drop of elements into another element (e.g., class into package)
+    * [ ] show iconized/visual representation of the inner elements
+  * [ ] _(bonus)_ a compartment-to-compartment relationship
+    * [ ] a "class-in-compartment"-to-"class-in-another-compartment" relationship
+  * [ ] _(bonus)_ event handling
+    * [ ] return events: draw them at package/compartment edge when stepped out
+    * [ ] "create" & "destroy" relationships:
+      * [ ] events to/from roles
+      * [ ] events to/from compartments
+* new
+  * [ ] undo/redo with respect to relationships
+  * [ ] when creating a relationship: choice of suitable relationship types
+  * [ ] relationship label (name) placeholder
+  * [ ] save/load as file download/upload
+  * [ ] compartment as new entity type (like a class-package mix)
