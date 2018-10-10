@@ -162,8 +162,8 @@ _skipped_
 
 ### Todos
 * previous
-  * [ ] drag-drop of elements into another element (e.g., class into package)
-    * [ ] show iconized/visual representation of the inner elements
+  * [ ] drag-drop of elements into another element (e.g., class into package) (Seb)
+    * [ ] show iconized/visual representation of the inner elements (Seb)
   * [ ] _(bonus)_ a compartment-to-compartment relationship
     * [ ] a "class-in-compartment"-to-"class-in-another-compartment" relationship
   * [ ] _(bonus)_ event handling
@@ -172,8 +172,8 @@ _skipped_
       * [ ] events to/from roles
       * [ ] events to/from compartments
 * new
-  * [ ] undo/redo with respect to relationships
-  * [ ] when creating a relationship: choice of suitable relationship types
-  * [ ] relationship label (name) placeholder
-  * [ ] save/load as file download/upload
-  * [ ] compartment as new entity type (like a class-package mix)
+  * [ ] undo/redo with respect to relationships (Lars)
+  * [ ] when creating a relationship: choice of suitable relationship types (Lars)
+  * [ ] relationship label (name) placeholder (Lars)
+  * [ ] save/load as file download/upload (Seb)
+  * [ ] compartment as new entity type (like a class-package mix) (Seb)
