@@ -175,5 +175,5 @@ _skipped_
   * [ ] undo/redo with respect to relationships (Lars)
   * [ ] when creating a relationship: choice of suitable relationship types (Lars)
   * [ ] relationship label (name) placeholder (Lars)
-  * [ ] save/load as file download/upload
+  * [ ] save/load as file download/upload (Lars)
   * [ ] compartment as new entity type (like a class-package mix) (Sebastian)
