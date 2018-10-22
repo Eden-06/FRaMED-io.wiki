@@ -177,3 +177,22 @@ _skipped_
   * [ ] relationship label (name) placeholder (Lars)
   * [ ] save/load as file download/upload (Lars)
   * [ ] compartment as new entity type (like a class-package mix) (Sebastian)
+
+## 19.10.2018
+
+### Notes
+* features demo (save/load, relations, undo/redo, compartments, class-in-comp)
+* formalities
+* discussion about backend and flat representation
+
+### Todos
+* main tasks
+  * colors
+    * [ ] roles = gray, classes = white, compartments = anything (but orange or blue)
+  * flat representation switch:
+    * [ ] switch off: list of element names in compartment (default)
+    * [ ] switch on: showing element shapes and relationships with auto-layout
+      * [ ] switch linker backend
+      * [ ] switch on -> show shapes (e.g., of class elements) instead of pure list of names
+* bonus tasks
+  * [ ] relationship labels only with double-click, otherwise hidden
