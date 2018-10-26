@@ -172,11 +172,11 @@ _skipped_
       * [ ] events to/from roles
       * [ ] events to/from compartments
 * new
-  * [ ] undo/redo with respect to relationships (Lars)
-  * [ ] when creating a relationship: choice of suitable relationship types (Lars)
-  * [ ] relationship label (name) placeholder (Lars)
-  * [ ] save/load as file download/upload (Lars)
-  * [ ] compartment as new entity type (like a class-package mix) (Sebastian)
+  * [x] undo/redo with respect to relationships (Lars)
+  * [x] when creating a relationship: choice of suitable relationship types (Lars)
+  * [x] relationship label (name) placeholder (Lars)
+  * [x] save/load as file download/upload (Lars)
+  * [x] compartment as new entity type (like a class-package mix) (Sebastian)
 
 ## 19.10.2018
 
@@ -188,11 +188,26 @@ _skipped_
 ### Todos
 * main tasks
   * colors
-    * [ ] roles = gray, classes = white, compartments = anything (but orange or blue)
-  * flat representation switch:
-    * [ ] switch off: list of element names in compartment (default)
-    * [ ] switch on: showing element shapes and relationships with auto-layout
-      * [ ] switch linker backend
-      * [ ] switch on -> show shapes (e.g., of class elements) instead of pure list of names
+    * [x] roles = gray, classes = white, compartments = anything (but orange or blue)
+  * [x] flat representation switch:
+    * [x] switch off: list of element names in compartment (default)
+    * [x] switch on: showing element shapes ~and relationships~ with auto-layout
+      * [x] switch linker backend
+      * [x] switch on -> show shapes (e.g., of class elements) instead of pure list of names
 * bonus tasks
   * [ ] relationship labels only with double-click, otherwise hidden
+
+## 26.10.2018
+
+### Notes
+* features demo (shape variation, flat-rep, flat-rep-switch, auto-layout, drop-in)
+* discussion about relationship representation
+* _(note)_ save of switch in view
+
+### Todos
+* main tasks
+  * [ ] relationships within flar-rep
+  * [ ] show relationships within auto-layout (better auto-layout algor.)
+  * [ ] relationship representation from outer compartment into inner comp.
+* bonus tasks
+  * [ ] _(open)_ relationship labels only with double-click, otherwise hidden
