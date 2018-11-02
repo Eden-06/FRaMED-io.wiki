@@ -11,6 +11,9 @@ No native jsPlumb solution (community version)
 - minimization of edges length
 - minimization of area
 - minimization of overlapping edges
+
+### Fruchterman-Reingold layout
+- https://github.com/gephi/gephi/wiki/Fruchterman-Reingold
 - https://vasturiano.github.io/force-graph/example/directional-links-particles/
 - https://beta.observablehq.com/@mbostock/d3-force-directed-graph (D3.js)
 
