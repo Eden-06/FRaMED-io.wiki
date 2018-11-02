@@ -219,6 +219,7 @@ _skipped_
 * auto-layout discussion (see wiki; no rubber-band, "Dagre" as fav)
 * arrow representation (always show the arrow heads)
   * Thomas will think about "deep arrow" layout -> "Port" (rectangle) layout for anchors ?
+  * Thomas will also think about visualization of everything with members of the chair of visualization.. you know .. because visualizations ..
 * formalities... >_>
 
 ### Todos
