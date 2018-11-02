@@ -218,7 +218,7 @@ _skipped_
 * feature demo (relationships in flat-rep)
 * auto-layout discussion (see wiki; no rubber-band, "Dagre" as fav)
 * arrow representation (always show the arrow heads)
-  * Thomas will think about "deep arrow" layout
+  * Thomas will think about "deep arrow" layout -> "Port" (rectangle) layout for anchors ?
 * formalities... >_>
 
 ### Todos
