@@ -25,7 +25,7 @@ No native jsPlumb solution (community version)
 - last commit 2010 (dead?)
 - http://jung.sourceforge.net/index.html
 
-## Dagre
+## Dagre - possible solution
 - js algorithm
 - small graphs
 - https://github.com/dagrejs/dagre/wiki
