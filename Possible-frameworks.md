@@ -3,7 +3,7 @@
 No native jsPlumb solution (community version)
 
 ## Tutorial
-- http://cs.brown.edu/people/rtamassi/papers/gd-tutorial/gd-constraints.pdf
+- http://cs.brown.edu/people/rtamassi/papers/gd-tutorial/gd-constraints.pdf (p. 60)
 
 ## Rubberband Algorithm / Elastic band
 - path optimization with given paths
