@@ -14,6 +14,11 @@ No native jsPlumb solution (community version)
 - https://vasturiano.github.io/force-graph/example/directional-links-particles/
 - https://beta.observablehq.com/@mbostock/d3-force-directed-graph (D3.js)
 
+## Jung
+- Java library
+- last commit 2010 (dead?)
+- http://jung.sourceforge.net/index.html
+
 ## Dagre
 - js algorithm
 - small graphs
