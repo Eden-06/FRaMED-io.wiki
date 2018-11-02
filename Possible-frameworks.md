@@ -19,6 +19,8 @@ No native jsPlumb solution (community version)
 - small graphs
 - https://github.com/dagrejs/dagre/wiki
 
+## Graphviz
+- https://graphviz.gitlab.io/documentation/
 
 # Requirements comparison
 
