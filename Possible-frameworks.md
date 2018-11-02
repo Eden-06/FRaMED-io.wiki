@@ -1,6 +1,6 @@
 # Auto Layout Problem
 
-No native jsPlumb solution
+No native jsPlumb solution (community version)
 
 ## Rubberband Algorithm / Elastic band
 - path optimization with given paths
