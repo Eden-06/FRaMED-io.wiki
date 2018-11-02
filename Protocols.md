@@ -206,8 +206,20 @@ _skipped_
 
 ### Todos
 * main tasks
-  * [ ] relationships within flar-rep
-  * [ ] show relationships within auto-layout (better auto-layout algor.)
+  * [x] relationships within flar-rep
+  * [x] think about better auto-layout algor.
   * [ ] relationship representation from outer compartment into inner comp.
 * bonus tasks
   * [ ] _(open)_ relationship labels only with double-click, otherwise hidden
+
+## 02.11.2018
+
+### Notes
+* feature demo (relationships in flat-rep)
+* auto-layout discussion (see wiki; no rubber-band, "Dagre" as fav)
+* arrow representation (always show the arrow heads)
+  * Thomas will think about "deep arrow" layout
+* formalities... >_>
+
+### Todos
+* [x] Nothing. Just pure void. 
