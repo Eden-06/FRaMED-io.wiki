@@ -1,3 +1,25 @@
+# Auto Layout Problem
+
+No native jsPlumb solution
+
+## Rubberband Algorithm / Elastic band
+- path optimization with given paths
+- solution for our problem?
+- https://www.cs.auckland.ac.nz/~rklette/talks/07_Kolkata.pdf
+
+## Force directed graphs
+- minimization of edges length
+- minimization of area
+- minimization of overlapping edges
+- https://vasturiano.github.io/force-graph/example/directional-links-particles/
+- https://beta.observablehq.com/@mbostock/d3-force-directed-graph (D3.js)
+
+## Dagre
+- js algorithm
+- small graphs
+- https://github.com/dagrejs/dagre/wiki
+
+
 # Requirements comparison
 
 | Framework                          | GoJS                     | MxGraph    | SVGjs  | jsPlumb     | jsPlumb
