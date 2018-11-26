@@ -231,11 +231,12 @@ _skipped_
 * _Ports_
   * [ ] add a port icon (small square) as "port" into the picto model, that may appear on the edge of every container element
   * [ ] port semantics: port as an inner element representative for outer relationships
+    - a port can exist for any inner model element, that are roles, events, scenes, compartments, ...)
     - can be used by multiple outer elements
-    - a port can be a representative for a combination of inner elements
+    - a port can be a representative for a combination of inner elements (e.g., a port for "role A" and "role B")
     - (nothing to do for inner-to-outer relationships by now)
 * _Events_
   * [ ] draw event bubbles
     * [ ] standard events (simple circle)
     * [ ] return events (double circle, only on edge of container)
-  * [ ] draw "create/destroy" connetcions 
+  * [ ] draw "create/destroy" connetcions (the "x" in the figure can be a role or a container)
