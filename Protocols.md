@@ -224,3 +224,18 @@ _skipped_
 
 ### Todos
 * [x] Nothing. Just pure void. 
+
+## Open Tasks
+* General
+  * [ ] try "Dagre" for auto layout
+* _Ports_
+  * [ ] add a port icon (small square) as "port" into the picto model, that may appear on the edge of every container element
+  * [ ] port semantics: port as an inner element representative for outer relationships
+    - can be used by multiple outer elements
+    - a port can be a representative for a combination of inner elements
+    - (nothing to do for inner-to-outer relationships by now)
+* _Events_
+  * [ ] draw event bubbles
+    * [ ] standard events (simple circle)
+    * [ ] return events (double circle, only on edge of container)
+  * [ ] draw "create/destroy" connetcions 
