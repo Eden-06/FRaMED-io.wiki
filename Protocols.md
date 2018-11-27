@@ -228,14 +228,16 @@ _skipped_
 ## Open Tasks
 * General
   * [ ] try "Dagre" for auto layout
-* _Ports_
+* _Ports_  
+    [[https://raw.githubusercontent.com/wiki/Eden-06/FRaMED-io/images/port.jpg|alt=Event notation]]
   * [ ] add a port icon (small square) as "port" into the picto model, that may appear on the edge of every container element
   * [ ] port semantics: port as an inner element representative for outer relationships
     - a port can exist for any inner model element, that are roles, events, scenes, compartments, ...)
     - can be used by multiple outer elements
     - a port can be a representative for a combination of inner elements (e.g., a port for "role A" and "role B")
     - (nothing to do for inner-to-outer relationships by now)
-* _Events_
+* _Events_  
+    [[https://raw.githubusercontent.com/wiki/Eden-06/FRaMED-io/images/events.jpg|alt=Event notation]]
   * [ ] draw event bubbles
     * [ ] standard events (simple circle)
     * [ ] return events (double circle, only on edge of container)
