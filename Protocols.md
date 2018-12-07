@@ -225,20 +225,37 @@ _skipped_
 ### Todos
 * [x] Nothing. Just pure void. 
 
-## Open Tasks
+## 07.12.2018
+### Notes
+* discuss current state
+* port & event discussion
+* small feature demo (anchor points, magnetic lines, model elements)
+* formalities ("task allocation", working hour time plans)
+
+### Open Tasks
 * General
+  * [ ] multiple anchor points for container
   * [ ] try "Dagre" for auto layout
 * _Ports_  
     [[https://raw.githubusercontent.com/wiki/Eden-06/FRaMED-io/images/port.jpg|alt=Event notation]]
-  * [ ] add a port icon (small square) as "port" into the picto model, that may appear on the edge of every container element
-  * [ ] port semantics: port as an inner element representative for outer relationships
+  * [ ] add an icon (small square) as "port" into the picto model, that may appear on the edge of every container element
+  * [ ] port semantics: port as an "inner element representative" that can be used by outer outer elements via a relationship
     - a port can exist for any inner model element, that are roles, events, scenes, compartments, ...)
     - can be used by multiple outer elements
     - a port can be a representative for a combination of inner elements (e.g., a port for "role A" and "role B")
     - (nothing to do for inner-to-outer relationships by now)
+    - target element as relationship label (instead of port label)
+    - draw arrow head on port
 * _Events_  
     [[https://raw.githubusercontent.com/wiki/Eden-06/FRaMED-io/images/events.jpg|alt=Event notation]]
   * [ ] draw event bubbles
-    * [ ] standard events (simple circle)
-    * [ ] return events (double circle, only on edge of container)
-  * [ ] draw "create/destroy" connetcions (the "x" in the figure can be a role or a container)
+    - standard events (simple circle)
+    - return events (boolean: double border line)
+  * [ ] draw event associations 
+    - connection between event <-> role/container
+    - simple implementation: choose between "create" or "destroy" when drag-drop the association end onto something 
+    - "create": dotted arrow with simple arrowhead towards role/container (consider the port semantics for 
+"inner elements")
+    - "destroy": dotted arrow with simple arrowhead towards the event
+    - 
+  * [ ] show name label for events
