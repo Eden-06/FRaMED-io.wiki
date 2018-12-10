@@ -227,8 +227,8 @@ _skipped_
 
 ## 07.12.2018
 ### Notes
-* discuss current state
-* port & event discussion
+* discussion of the current state
+* port & event discussions
 * small feature demo (anchor points, magnetic lines, model elements)
 * formalities ("task allocation", working hour time plans)
 
@@ -254,8 +254,6 @@ _skipped_
   * [ ] draw event associations 
     - connection between event <-> role/container
     - simple implementation: choose between "create" or "destroy" when drag-drop the association end onto something 
-    - "create": dotted arrow with simple arrowhead towards role/container (consider the port semantics for 
-"inner elements")
+    - "create": dotted arrow with simple arrowhead towards role/container (we have to consider the "port" for connection towards "inner elements")
     - "destroy": dotted arrow with simple arrowhead towards the event
-    - 
   * [ ] show name label for events
