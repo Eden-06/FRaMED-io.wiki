@@ -235,8 +235,8 @@ _skipped_
 ### Open Tasks
 * General
   * [ ] multiple anchor points for container
-  * [ ] try "Dagre" for auto layout
-* _Ports_  
+  * [ ] try "Dagre" for auto layout - Seb (demo in git repo)
+* _Ports_  - added by Lars ( + border view container)
     [[https://raw.githubusercontent.com/wiki/Eden-06/FRaMED-io/images/port.jpg|alt=Event notation]]
   * [ ] add an icon (small square) as "port" into the picto model, that may appear on the edge of every container element
   * [ ] port semantics: port as an "inner element representative" that can be used by outer outer elements via a relationship
