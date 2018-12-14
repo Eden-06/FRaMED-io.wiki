@@ -234,15 +234,15 @@ _skipped_
 
 ### Open Tasks
 * General
-  * [ ] multiple anchor points for container
-  * [ ] try "Dagre" for auto layout - Seb (demo in git repo)
+  * [x] multiple anchor points for container
+  * [x] try "Dagre" for auto layout - Seb (demo in git repo)
 * _Ports_  - added by Lars ( + border view container)
     [[https://raw.githubusercontent.com/wiki/Eden-06/FRaMED-io/images/port.jpg|alt=Event notation]]
-  * [ ] add an icon (small square) as "port" into the picto model, that may appear on the edge of every container element
-  * [ ] port semantics: port as an "inner element representative" that can be used by outer outer elements via a relationship
+  * [x] add an icon (small square) as "port" into the picto model, that may appear on the edge of every container element
+  * [x] port semantics: port as an "inner element representative" that can be used by outer outer elements via a relationship
     - a port can exist for any inner model element, that are roles, events, scenes, compartments, ...)
     - can be used by multiple outer elements
-    - a port can be a representative for a combination of inner elements (e.g., a port for "role A" and "role B")
+    - ~a port can be a representative for a combination of inner elements (e.g., a port for "role A" and "role B")~
     - (nothing to do for inner-to-outer relationships by now)
     - target element as relationship label (instead of port label)
     - draw arrow head on port
@@ -256,4 +256,22 @@ _skipped_
     - simple implementation: choose between "create" or "destroy" when drag-drop the association end onto something 
     - "create": dotted arrow with simple arrowhead towards role/container (we have to consider the "port" for connection towards "inner elements")
     - "destroy": dotted arrow with simple arrowhead towards the event
-  * [ ] show name label for events
+  * [x] show name label for events
+
+## 14.12.2018
+
+### Notes
+* next meeting 21.12.
+* auto-layout demo
+  * various parameters
+  * one "main class" as options
+  * implementable for flar & deep
+* anchor point & port demo, return events possible
+
+### Open Tasks
+* [ ] labels for entities (esp. ports and events)
+* [ ] drag-drop associations into containers -> create ports
+  * [ ] esp. fulfillment arrow into compartment
+* [ ] return ebent: double boarder line
+* [ ] event associations: "create" & "destroy" (see above at previous' tasks)
+* [ ] ...
