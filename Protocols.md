@@ -261,17 +261,28 @@ _skipped_
 ## 14.12.2018
 
 ### Notes
-* next meeting 21.12.
 * auto-layout demo
   * various parameters
   * one "main class" as options
   * implementable for flar & deep
-* anchor point & port demo, return events possible
+* anchor point & port demo, return events are possible
+* next meeting in January
 
 ### Open Tasks
-* [ ] labels for entities (esp. ports and events)
-* [ ] drag-drop associations into containers -> create ports
-  * [ ] esp. fulfillment arrow into compartment
-* [ ] return ebent: double boarder line
-* [ ] event associations: "create" & "destroy" (see above at previous' tasks)
-* [ ] ...
+* _short term_ (~ next 3-4 weeks)
+  * [ ] apply the Dagre framework and enable auto-layout
+  * [ ] labels for entities (esp. ports and events)
+  * [ ] _main task 1_: implement the use case of adding an association from an outer towards an inner element (within a container)
+    - click on an (outer) element (e.g., a class) and start drawing the association, drop it on a container
+    - the system should ask for a target (inner) element (= drop-down list of available possible elements)
+    - the association gets drawn and a port gets created (if not already available)
+    - _(bonus)_ if the association is dropped directly on an inner element, the editor choose this element as target without question
+  * [ ] _main task 2_: events
+    - enable return events (as a switch of "standard" events)
+    - event associations: "create" & "destroy" (see above at previous tasks)
+
+* _long term_ (~ January/February)
+  * implement CROM and BROS edit policies (constraints regarding the creation and usage of elements)
+    - e.g., 'no class can be created in a compartment'
+    - e.g., 'fulfillment arrows have to end with a role, a role port, or with an compartment'
+    - ...
