@@ -270,19 +270,34 @@ _skipped_
 
 ### Open Tasks
 * _short term_ (~ next 3-4 weeks)
-  * [ ] apply the Dagre framework and enable auto-layout
-  * [ ] labels for entities (esp. ports and events)
-  * [ ] _main task 1_: implement the use case of adding an association from an outer towards an inner element (within a container)
+  * [x] apply the Dagre framework and enable auto-layout
+  * [x] labels for entities (esp. ports and events)
+  * [x] _main task 1_: implement the use case of adding an association from an outer towards an inner element (within a container)
     - click on an (outer) element (e.g., a class) and start drawing the association, drop it on a container
     - the system should ask for a target (inner) element (= drop-down list of available possible elements)
     - the association gets drawn and a port gets created (if not already available)
     - _(bonus)_ if the association is dropped directly on an inner element, the editor choose this element as target without question
   * [ ] _main task 2_: events
-    - enable return events (as a switch of "standard" events)
-    - event associations: "create" & "destroy" (see above at previous tasks)
+    - [ ] enable return events (as a switch of "standard" events)
+    - [ ] event associations: "create" & "destroy" (see above at previous tasks)
 
 * _long term_ (~ January/February)
   * implement CROM and BROS edit policies (constraints regarding the creation and usage of elements)
     - e.g., 'no class can be created in a compartment'
     - e.g., 'fulfillment arrows have to end with a role, a role port, or with an compartment'
     - ...
+
+## 11.01.2019
+### Notes
+* auto-layout demo
+* ports
+* technical dicussion
+
+### Todos
+* [ ] auto-layout -> dynamic container size, dependent on graph
+* [ ] fix labels for ports
+* [ ] fix "high frequency" highlighting bug
+* [ ] port highlighting when hovering over class (and vice versa)
+* Events:
+  * [ ] normal event becomes "return event" whith switch
+  * [ ] return events: on edge of containers (in flat rep) or random (when stepped in)
