@@ -309,6 +309,7 @@ _skipped_
 ### Todos
 * [ ] Gruppen (Packages) als UML Packages darstellen
 * [ ] CompartmentType um Attributen und Operationen erweitern
+* [ ] RoleType um Attribute und Operationen erweitern
 * Edit Policies Implementieren
    ```
    //CanEvent Type "(" Feature ")" "when" Predicate ";" 
