@@ -44,11 +44,11 @@
     * [x] different types
     * [x] names, multiplicities
     * [x] directed and undirected
-    * [X] drag-drop of anchor points
+    * [ ] drag-drop of anchor points
   * entities
-    * [X] different types
+    * [ ] different types
   * configuration
-    * [X] change element type at runtime
+    * [ ] change element type at runtime
     * [x] (graphically hidden) data within elements
 
 ## 07.08.2018
@@ -57,4 +57,247 @@
 
 * presentation of new UML features
 * another introduction into BROS
-* feasibility talk about
+* feasibility talk about:
+  * reuse of elements in different views
+  * cutting lines
+  * background: fixed, zoom, snap of elements, infinite size
+
+### Todos (1-3 weeks)
+* previous todos:
+  * [x] drag-drop of relationship anchor points
+  * [x] creating a relationship type at runtime
+  * [x] editable multiplicity
+    * [ ] suggested presets
+* extending the functionality of the UML editor, part II
+  * general
+    * [x] element type change at runtime
+    * [ ] suggest presets when creating new elements
+    * [x] multi-selection of elements
+      * [x] drag-drop
+    * [ ] drag-drop of elements into another element (e.g., class into package)
+      * [ ] ~(_bonus_) flat representation support with package resizing~
+      * [ ] show iconized/visual representation of the inner elements
+    * [ ] add metadata for root diagram (Author, Contributors, Creation-Date, Modify-Date, Metric-Example: # of Elements)
+  * relationships
+    * [x] properties available in the sidebar
+    * [x] change relationship source and target at runtime, incl. "swap" button
+    * [x] relationship labels (name, multipl.) above or to the right of the line, able to be moved by the user
+    * [x] (_brainstorming_) small arcs at edge overlap (_-> far future_)
+
+
+## 14.08.2018
+
+### Notes
+* info about current state
+
+### Todos
+* finish previous todos
+  * [ ] suggest presets when creating new elements and for multiplicities
+  * [ ] drag-drop of elements into another element (e.g., class into package)
+    * [ ] ~(_bonus_) flat representation support with package resizing~
+    * [ ] show iconized/visual representation of the inner elements
+  * [ ] add metadata for root diagram (Author, Contributors, Creation-Date, Modify-Date, Metric-Example: # of Elements)
+* new
+  * [ ] try drawing of "return events": bubbles at the edge of a package (view from outside) and at the left of a drawing canvas inside the package (when stepped in)
+  * [ ] a package-to-package relationship
+  * [ ] a "class-in-package"-to-"class-in-another-package" relationship (inheritance)
+
+## 23.08.2018
+_skipped_
+
+## 25.09.2018
+
+### Notes
+* discussion about editor architecture (domain model, link model, picto model)
+* sum up of the last weeks
+
+### Todos
+* previous
+  * [ ] suggest presets when creating new elements and for multiplicities
+  * [ ] drag-drop of elements into another element (e.g., class into package)
+    * [ ] show iconized/visual representation of the inner elements
+  * [ ] add metadata for root diagram (Author, Contributors, Creation-Date, Modify-Date, Metric-Example: # of Elements)
+  * [ ] try drawing of "return events": bubbles at the edge of a package (view from outside) and at the left of a drawing canvas inside the package (when stepped in)
+  * [ ] a package-to-package relationship
+  * [ ] a "class-in-package"-to-"class-in-another-package" relationship (inheritance)
+* new
+  * [ ] relationships from return events to everything else
+
+
+## 04.10.2018
+
+### Notes
+* architecture discussion
+* persistency with JSON
+* tasks done:
+  * [x] suggest presets when creating new elements and for multiplicities
+  * [x] add metadata for root diagram (Author, Contributors, Creation-Date, Modify-Date, Metric-Example: # of Elements)
+  * [x] try drawing of "return events"
+
+### Todos
+* previous
+  * [ ] drag-drop of elements into another element (e.g., class into package)
+    * [ ] show iconized/visual representation of the inner elements
+  * [ ] a package-to-package relationship
+    * [ ] a "class-in-package"-to-"class-in-another-package" relationship (inheritance)
+  * [ ] ~relationships from return events to/from roles and packages/compartments~
+* new
+  * [ ] event handling
+    * [ ] return events: draw them at package/compartment edge when stepped out
+    * [ ] "create" & "destroy" relationships:
+      * [ ] events to/from roles
+      * [ ] events to/from packages
+  * [ ] backend: linker & edit policies
+
+## 09.10.2018
+
+### Notes
+* **supervisor note**: Please write down which task you are doing (may differ from the concrete list), what you are working on, the progress you have made and/or what the problems are.
+* general outlook
+* "sharpening" of the goals
+* main tasks done:
+  * [x] backend: linker & edit policies
+  * [x] persistency
+  * [x] initial undo/redo
+
+### Todos
+* previous
+  * [ ] drag-drop of elements into another element (e.g., class into package) (Sebastian)
+    * [ ] show iconized/visual representation of the inner elements (Sebastian)
+  * [ ] _(bonus)_ a compartment-to-compartment relationship
+    * [ ] a "class-in-compartment"-to-"class-in-another-compartment" relationship
+  * [ ] _(bonus)_ event handling
+    * [ ] return events: draw them at package/compartment edge when stepped out
+    * [ ] "create" & "destroy" relationships:
+      * [ ] events to/from roles
+      * [ ] events to/from compartments
+* new
+  * [x] undo/redo with respect to relationships (Lars)
+  * [x] when creating a relationship: choice of suitable relationship types (Lars)
+  * [x] relationship label (name) placeholder (Lars)
+  * [x] save/load as file download/upload (Lars)
+  * [x] compartment as new entity type (like a class-package mix) (Sebastian)
+
+## 19.10.2018
+
+### Notes
+* features demo (save/load, relations, undo/redo, compartments, class-in-comp)
+* formalities
+* discussion about backend and flat representation
+
+### Todos
+* main tasks
+  * colors
+    * [x] roles = gray, classes = white, compartments = anything (but orange or blue)
+  * [x] flat representation switch:
+    * [x] switch off: list of element names in compartment (default)
+    * [x] switch on: showing element shapes ~and relationships~ with auto-layout
+      * [x] switch linker backend
+      * [x] switch on -> show shapes (e.g., of class elements) instead of pure list of names
+* bonus tasks
+  * [ ] relationship labels only with double-click, otherwise hidden
+
+## 26.10.2018
+
+### Notes
+* features demo (shape variation, flat-rep, flat-rep-switch, auto-layout, drop-in)
+* discussion about relationship representation
+* _(note)_ save of switch in view
+
+### Todos
+* main tasks
+  * [x] relationships within flar-rep
+  * [x] think about better auto-layout algor.
+  * [ ] relationship representation from outer compartment into inner comp.
+* bonus tasks
+  * [ ] _(open)_ relationship labels only with double-click, otherwise hidden
+
+## 02.11.2018
+
+### Notes
+* feature demo (relationships in flat-rep)
+* auto-layout discussion (see wiki; no rubber-band, "Dagre" as fav)
+* arrow representation (always show the arrow heads)
+  * Thomas will think about "deep arrow" layout -> "Port" (rectangle) layout for anchors ?
+  * Thomas will also think about visualization of everything with members of the chair of visualization.. you know .. because visualizations ..
+* formalities... >_>
+
+### Todos
+* [x] Nothing. Just pure void. 
+
+## 07.12.2018
+### Notes
+* discussion of the current state
+* port & event discussions
+* small feature demo (anchor points, magnetic lines, model elements)
+* formalities ("task allocation", working hour time plans)
+
+### Open Tasks
+* General
+  * [x] multiple anchor points for container
+  * [x] try "Dagre" for auto layout - Seb (demo in git repo)
+* _Ports_  - added by Lars ( + border view container)
+    [[https://raw.githubusercontent.com/wiki/Eden-06/FRaMED-io/images/port.jpg|alt=Event notation]]
+  * [x] add an icon (small square) as "port" into the picto model, that may appear on the edge of every container element
+  * [x] port semantics: port as an "inner element representative" that can be used by outer outer elements via a relationship
+    - a port can exist for any inner model element, that are roles, events, scenes, compartments, ...)
+    - can be used by multiple outer elements
+    - ~a port can be a representative for a combination of inner elements (e.g., a port for "role A" and "role B")~
+    - (nothing to do for inner-to-outer relationships by now)
+    - target element as relationship label (instead of port label)
+    - draw arrow head on port
+* _Events_  
+    [[https://raw.githubusercontent.com/wiki/Eden-06/FRaMED-io/images/events.jpg|alt=Event notation]]
+  * [ ] draw event bubbles
+    - standard events (simple circle)
+    - return events (boolean: double border line)
+  * [ ] draw event associations 
+    - connection between event <-> role/container
+    - simple implementation: choose between "create" or "destroy" when drag-drop the association end onto something 
+    - "create": dotted arrow with simple arrowhead towards role/container (we have to consider the "port" for connection towards "inner elements")
+    - "destroy": dotted arrow with simple arrowhead towards the event
+  * [x] show name label for events
+
+## 14.12.2018
+
+### Notes
+* auto-layout demo
+  * various parameters
+  * one "main class" as options
+  * implementable for flar & deep
+* anchor point & port demo, return events are possible
+* next meeting in January
+
+### Open Tasks
+* _short term_ (~ next 3-4 weeks)
+  * [x] apply the Dagre framework and enable auto-layout
+  * [x] labels for entities (esp. ports and events)
+  * [x] _main task 1_: implement the use case of adding an association from an outer towards an inner element (within a container)
+    - click on an (outer) element (e.g., a class) and start drawing the association, drop it on a container
+    - the system should ask for a target (inner) element (= drop-down list of available possible elements)
+    - the association gets drawn and a port gets created (if not already available)
+    - _(bonus)_ if the association is dropped directly on an inner element, the editor choose this element as target without question
+  * [ ] _main task 2_: events
+    - [ ] enable return events (as a switch of "standard" events)
+    - [ ] event associations: "create" & "destroy" (see above at previous tasks)
+
+* _long term_ (~ January/February)
+  * implement CROM and BROS edit policies (constraints regarding the creation and usage of elements)
+    - e.g., 'no class can be created in a compartment'
+    - e.g., 'fulfillment arrows have to end with a role, a role port, or with an compartment'
+    - ...
+
+## 11.01.2019
+### Notes
+* auto-layout demo
+* ports
+* technical dicussion
+
+### Todos
+* [ ] auto-layout -> dynamic container size, dependent on graph
+* [ ] fix labels for ports
+* [ ] fix "high frequency" highlighting bug
+* [ ] port highlighting when hovering over class (and vice versa)
+* Events:
+  * [ ] normal event becomes "return event" whith switch
+  * [ ] return events: on edge of containers (in flat rep) or random (when stepped in)
