@@ -294,10 +294,31 @@ _skipped_
 * technical dicussion
 
 ### Todos
-* [ ] auto-layout -> dynamic container size, dependent on graph
-* [ ] fix labels for ports
-* [ ] fix "high frequency" highlighting bug
-* [ ] port highlighting when hovering over class (and vice versa)
+* [X] auto-layout -> dynamic container size, dependent on graph
+* [X] fix labels for ports
+* [X] fix "high frequency" highlighting bug
+* [X] port highlighting when hovering over class (and vice versa)
 * Events:
-  * [ ] normal event becomes "return event" whith switch
-  * [ ] return events: on edge of containers (in flat rep) or random (when stepped in)
+  * [X] normal event becomes "return event" with switch
+  * [X] return events: on edge of containers (in flat rep) or random (when stepped in)
+
+## 18.01.2019
+### Notes
+* all Todos are fulfilled
+
+### Todos
+* [ ] Gruppen (Packages) als UML Packages darstellen
+* [ ] CompartmentType um Attributen und Operationen erweitern
+* Edit Policies Implementieren
+   ```
+   //CanEvent Type "(" Feature ")" "when" Predicate ";" 
+   Start Relationship (Relationships) when IsSourceType(RoleType);
+   Add Relationship (Relationships) when IsTargetType(RoleType) and IsSourceType(RoleType) and !SourceEqualsTarget();
+   Add RoleType (true) when InType(CompartmentType);
+   Create RoleType (true) when InType(CompartmentType); 
+   Direct_Edit RoleType (true) when true;
+   ```
+    * [ ] Implement default EditPolicies (cf. [https://github.com/leondart/FRaMED/wiki/EditPolicy-Rules](Rules) or the Files send to you)
+    * [ ] Implement EditPolicies for Rules with features (Naturals, CompartmentTypes, Relationships)
+    * [ ] Implement Rules according to Event Relations (from Event to Role Type, or from Role Type to Event), i.e., wie im BROS Papier beschrieben (Siehe PDF-Datei).
+
