@@ -308,8 +308,8 @@ _skipped_
 
 ### Todos
 * [ ] Gruppen (Packages) als UML Packages darstellen
-* [ ] CompartmentType um Attributen und Operationen erweitern
-* [ ] RoleType um Attribute und Operationen erweitern
+* [x] CompartmentType um Attributen und Operationen erweitern
+* [x] RoleType um Attribute und Operationen erweitern
 * Edit Policies Implementieren
    ```
    //CanEvent Type "(" Feature ")" "when" Predicate ";" 
@@ -319,7 +319,32 @@ _skipped_
    Create RoleType (true) when InType(CompartmentType); 
    Direct_Edit RoleType (true) when true;
    ```
-    * [ ] Implement default EditPolicies (cf. [Rules](https://github.com/leondart/FRaMED/wiki/EditPolicy-Rules) or the Files send to you)
-    * [ ] Implement EditPolicies for Rules with features (Naturals, CompartmentTypes, Relationships)
+    * [x] Implement default EditPolicies (cf. [Rules](https://github.com/leondart/FRaMED/wiki/EditPolicy-Rules) or the Files send to you)
+    * [x] Implement EditPolicies for Rules with features (Naturals, CompartmentTypes, Relationships)
     * [ ] Implement Rules according to Event Relations (from Event to Role Type, or from Role Type to Event), i.e., wie im BROS Papier beschrieben (Siehe PDF-Datei).
 
+## 25.01.
+### Notes
+* demos
+* edit policies for Framed (1.0) -> Thomas' Feedback needed
+  * fulfillment: natural -> role ?
+  * create natural within compartment ?
+  * (see problem list)
+* relationships over two edges ?
+* comfort feature: change package size when changing the size of inner elements
+
+
+### Todos
+* [ ] change of the container height when adding new attributes/operations 
+* [ ] possibility to change attrib/ops when stepped in
+* [ ] bug fixes with swap button
+* Events
+  * create/destroy relationship
+    * event <-> role/scene
+    * event labels
+  * scene (+attributes)
+  * edit policies for create/destroy & events & scenes
+* [ ] full view toggle in flar rep
+* auto-size of packages
+  * [ ] auto-size button
+  * [ ] auto-size when moving elements over the edge
