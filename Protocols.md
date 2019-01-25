@@ -319,7 +319,7 @@ _skipped_
    Create RoleType (true) when InType(CompartmentType); 
    Direct_Edit RoleType (true) when true;
    ```
-    * [ ] Implement default EditPolicies (cf. [https://github.com/leondart/FRaMED/wiki/EditPolicy-Rules](Rules) or the Files send to you)
+    * [ ] Implement default EditPolicies (cf. [Rules](https://github.com/leondart/FRaMED/wiki/EditPolicy-Rules) or the Files send to you)
     * [ ] Implement EditPolicies for Rules with features (Naturals, CompartmentTypes, Relationships)
     * [ ] Implement Rules according to Event Relations (from Event to Role Type, or from Role Type to Event), i.e., wie im BROS Papier beschrieben (Siehe PDF-Datei).
 
