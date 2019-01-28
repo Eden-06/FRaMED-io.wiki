@@ -325,26 +325,32 @@ _skipped_
 
 ## 25.01.
 ### Notes
-* demos
-* edit policies for Framed (1.0) -> Thomas' Feedback needed
-  * fulfillment: natural -> role ?
-  * create natural within compartment ?
-  * (see problem list)
-* relationships over two edges ?
-* comfort feature: change package size when changing the size of inner elements
-
+* feature demos
+* edit policies for Framed (1.0) -> Thomas' feedback needed
+  * missing natural-role fulfillment: was intended, a historical design decition .. however, we now allow such a connection
+  * create natural within compartment: ?
+* discussion: relationships over two edges (e.g., into stacked packages): we should implement a first simple solution (a port on every crossing edge + a fulfillment from the filler to the first edge port)
+* new svg icons for event types
 
 ### Todos
-* [ ] change of the container height when adding new attributes/operations 
-* [ ] possibility to change attrib/ops when stepped in
+* [ ] change of the container height when adding new attributes/operations
+* [ ] possibility to change attributes/operations (e.g., in sidebar) when stepped in
 * [ ] bug fixes with swap button
-* Events
-  * create/destroy relationship
-    * event <-> role/scene
-    * event labels
-  * scene (+attributes)
-  * edit policies for create/destroy & events & scenes
-* [ ] full view toggle in flar rep
+* [ ] "full view" toggle for inner elements in flat-rep (with regard to auto-sizing)
 * auto-size of packages
   * [ ] auto-size button
-  * [ ] auto-size when moving elements over the edge
+  * [ ] auto-size when moving elements over the edge (but no "auto-downsizing")
+* Events
+  * [ ] create/destroy relationship:
+    * possible between event <-> role/scene as dashed line with simple (filled) arrowhead
+    * "create" only possible from event, "destroy" only possible towards events; switch button between types for already drawn arrows
+  * [ ] event labels
+* Scenes
+  * [ ] representation
+    * sub-type of package, has only name and attributes but no operations
+    * like compartment but with an additional vertical (left) borderline .. see paper PDF
+  * [ ] some specific requirements:
+    * needs at least one "invoker" event as initiator of the scene (paper page 10) -> event with "create" arrow towards the scene
+    * needs at least one return event (the exit events are optional)
+    * no objects/naturals can be part of the scene, only roles and events
+    * unlike compartments, a scene cannot play a role itself or can be filled by a role
