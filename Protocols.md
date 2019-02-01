@@ -333,10 +333,14 @@ _skipped_
 * new svg icons for event types
 
 ### Todos
+* [x] possibility to change attributes/operations (e.g., in sidebar) when stepped in
+* [x] package notch
+* [x] "full view" toggle for inner elements in flat-rep (with regard to auto-sizing)
 * [ ] change of the container height when adding new attributes/operations
-* [ ] possibility to change attributes/operations (e.g., in sidebar) when stepped in
-* [ ] bug fixes with swap button
-* [ ] "full view" toggle for inner elements in flat-rep (with regard to auto-sizing)
+* bug fixes 
+  * [ ] arrow swap button
+  * [ ] click into labels (e.g., relationship name) not possible
+  * [ ] check source/target when drawing the composition & bug with disply of deleted compositions (renderer?)
 * auto-size of packages
   * [ ] auto-size button
   * [ ] auto-size when moving elements over the edge (but no "auto-downsizing")
@@ -354,3 +358,41 @@ _skipped_
     * needs at least one return event (the exit events are optional)
     * no objects/naturals can be part of the scene, only roles and events
     * unlike compartments, a scene cannot play a role itself or can be filled by a role
+
+## 01.02.
+### Notes
+* edit poilicy discussions
+  * fulfillment from object to role allowed
+  * no natural types in compartments
+* colors of elements (package, event, ...)
+
+### Todos
+_Open Issues_
+* General 
+  * [ ] change of the container height when adding new attributes/operations
+* Bug fixes 
+  * [ ] arrow swap button (this error only happens within compartments)
+  * [ ] click into labels (e.g., relationship name) not possible
+  * [ ] check source/target when drawing the composition
+  * [ ] bug with display of deleted compositions (renderer?) 
+* Auto-size of packages
+  * [ ] auto-size button
+  * [ ] auto-size when moving elements over the edge (but no "auto-downsizing")
+* Events
+  * [ ] create/destroy relationship:
+    * possible between event <-> role/scene as dashed line with simple (filled) arrowhead
+    * "create" only possible from event, "destroy" only possible towards events; switch button between types for already drawn arrows
+  * [ ] event labels
+* Scenes
+  * [ ] representation
+    * sub-type of package, has only name and attributes but no operations
+    * like compartment but with an additional vertical (left) borderline .. see paper PDF
+  * [ ] some specific requirements:
+    * needs at least one "invoker" event as initiator of the scene (paper page 10) -> event with "create" arrow towards the scene
+    * needs at least one return event (the exit events are optional)
+    * no objects/naturals can be part of the scene, only roles and events
+    * unlike compartments, a scene cannot play a role itself or can be filled by a role
+
+_New Issues_
+* [ ] nice screenshot of the modeled banking example
+* [ ] new button for the sidebar for instant hide/show
