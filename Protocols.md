@@ -372,9 +372,9 @@ _Open Issues_
   * [ ] change of the container height when adding new attributes/operations
 * Bug fixes 
   * [ ] arrow swap button (this error only happens within compartments)
-  * [ ] click into labels (e.g., relationship name) not possible
+  * [x] click into labels (e.g., relationship name) not possible
   * [ ] check source/target when drawing the composition
-  * [ ] bug with display of deleted compositions (renderer?) 
+  * [x] bug with display of deleted compositions (renderer?) 
 * Auto-size of packages
   * [ ] auto-size button
   * [ ] auto-size when moving elements over the edge (but no "auto-downsizing")
@@ -395,4 +395,4 @@ _Open Issues_
 
 _New Issues_
 * [ ] nice screenshot of the modeled banking example
-* [ ] new button for the sidebar for instant hide/show
+* [x] new button for the sidebar for instant hide/show
