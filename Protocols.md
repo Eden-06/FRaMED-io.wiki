@@ -394,5 +394,5 @@ _Open Issues_
     * unlike compartments, a scene cannot play a role itself or can be filled by a role
 
 _New Issues_
-* [ ] nice screenshot of the modeled banking example
+* [x] nice screenshot of the modeled banking example
 * [x] new button for the sidebar for instant hide/show
