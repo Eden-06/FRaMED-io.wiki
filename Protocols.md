@@ -369,7 +369,7 @@ _skipped_
 ### Todos
 _Open Issues_
 * General 
-  * [ ] change of the container height when adding new attributes/operations
+  * [x] change of the container height when adding new attributes/operations
 * Bug fixes 
   * [ ] arrow swap button (this error only happens within compartments)
   * [x] click into labels (e.g., relationship name) not possible
