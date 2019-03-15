@@ -396,3 +396,26 @@ _Open Issues_
 _New Issues_
 * [x] nice screenshot of the modeled banking example
 * [x] new button for the sidebar for instant hide/show
+
+## 15.03.
+### Notes
+* feature demo
+  * scenes
+  * events, create/destroy (+ arrow discussion)
+* relationship discussion
+  * difference between *association* (between naturals) and *relationship* (between roles)
+  * aggregation (empty diamond) and composition (filled diamond) between role-role and natural-natural
+* naming: no space char
+* bugs
+
+### Todos
+_Open Issues_
+* Auto-size of packages
+  * [ ] auto-size button
+  * [ ] auto-size when moving elements over the edge (but no "auto-downsizing")
+* Events
+  * [ ] event labels
+
+_New Issues_
+* [ ] check path features: "moving endpoints" and "change path"
+* [ ] bug fixes
