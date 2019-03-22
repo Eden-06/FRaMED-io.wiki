@@ -419,3 +419,7 @@ _Open Issues_
 _New Issues_
 * [ ] check path features: "moving endpoints" and "change path"
 * [ ] bug fixes
+
+## 22.03.2019
+### Notes
+* bug fix demo 👍 
