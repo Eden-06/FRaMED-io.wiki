@@ -414,12 +414,27 @@ _Open Issues_
   * [ ] auto-size button
   * [ ] auto-size when moving elements over the edge (but no "auto-downsizing")
 * Events
-  * [ ] event labels
+  * [X] event labels
 
 _New Issues_
-* [ ] check path features: "moving endpoints" and "change path"
+* [X] check path features: "moving endpoints" and "change path"
 * [ ] bug fixes
 
 ## 22.03.2019
 ### Notes
 * bug fix demo 👍 
+
+## 5.4.2019
+### Notes
+* bug fixes created more bugs
+
+### Todos
+_Open Issues_
+* Auto-size of packages
+  * [ ] auto-size button
+  * [ ] auto-size when moving elements over the edge (but no "auto-downsizing")
+
+_New Issues_
+* [ ] bug fixes
+* [ ] Double event labels when toggling flat view
+* [ ] Create Relation to Parent (Scene / Compartment) should be forbidden
