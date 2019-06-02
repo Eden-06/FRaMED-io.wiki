@@ -4,7 +4,7 @@
 
 ## Menu
 
-| Element | Description |
+| Entry | Description |
 | --- | --- |
 | **File** ||
 | New... | Create a new document. The current document will be removed. This process cannot be reversed. |
@@ -26,18 +26,18 @@
 
 ## Toolbar
 
-| Element | Description |
-| --- | --- |
-| 100% | Displays the current zoom level. This field can be directly edited. |
-| ![Zoom in icon](images/ui/ui-zoom-in.png) Zoom in | Increase the current zoom step. |
-| ![Zoom out icon](images/ui/ui-zoom-out.png) Zoom out | Decrease the current zoom step. |
-| ![Undo icon](images/ui/ui-undo.png) Undo | See Menu->Edit->Undo. |
-| ![Redo icon](images/ui/ui-redo.png) Redo | See Menu->Edit-Redo. |
-|||
-| ![Toggle touch control icon](images/ui/ui-touch-control.png) Toggle touch control | Toggle the scroll mode. Disabled: Scroll changes the current zoom step. Enabled: Scroll moves the diagram. This is useful for touchpads. |
-| ![Toggle grid icon](images/ui/ui-grid.png) Toggle grid | Toggles if the diagram should draw a background grid |
-| ![Toggle snap to grid icon](images/ui/ui-snap-to-grid.png) Toggle snap to grid | Toggles if elements should snap to the grid when they are moved. |
-| ![Toggle snap to view icon](images/ui/ui-snap-to-view.png) Toggle snap to view | Toggles if elements should snap to the border of near other elements when they are moved. |
+| Icon | Name | Description |
+| --- | --- | --- |
+| 100% | Zoom step | Displays the current zoom step. This field can be directly edited. |
+| ![Zoom in icon](images/ui/ui-zoom-in.png) | Zoom in | Increase the current zoom step. |
+| ![Zoom out icon](images/ui/ui-zoom-out.png) | Zoom out | Decrease the current zoom step. |
+| ![Undo icon](images/ui/ui-undo.png) | Undo | See Menu->Edit->Undo. |
+| ![Redo icon](images/ui/ui-redo.png) | Redo | See Menu->Edit-Redo. |
+||||
+| ![Toggle touch control icon](images/ui/ui-touch-control.png) | Toggle touch control | Toggle the scroll mode. Disabled: Scroll changes the current zoom step. Enabled: Scroll moves the diagram. This is useful for touchpads. |
+| ![Toggle grid icon](images/ui/ui-grid.png) | Toggle grid | Toggles if the diagram should draw a background grid |
+| ![Toggle snap to grid icon](images/ui/ui-snap-to-grid.png) | Toggle snap to grid | Toggles if elements should snap to the grid when they are moved. |
+| ![Toggle snap to view icon](images/ui/ui-snap-to-view.png) | Toggle snap to view | Toggles if elements should snap to the border of near other elements when they are moved. |
 
 ## Diagram
 
