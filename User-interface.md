@@ -41,7 +41,31 @@
 
 ## Diagram
 
-> TODO
+| Icon | Name | Description |
+| --- | --- | --- |
+| ![Package icon](images/elements/package.svg) | Package | - |
+| ![Scene icon](images/elements/scene.svg) | Scene | - |
+| ![Compartment icon](images/elements/compartment.svg) | Compartment | - |
+| ![Package icon](images/elements/class.svg) | Class | - |
+| ![Package icon](images/elements/roletype.svg) | Roletype | - |
+| ![Package icon](images/elements/event.svg) | Event | - |
+| ![Package icon](images/elements/returnevent.svg) | Return event | - |
+| ![Package icon](images/elements/attribute.svg) | Attribute | - |
+| ![Package icon](images/elements/method.svg) | Method | - |
+|||
+| ![Package icon](images/elements/event.svg) | Standart event | - |
+| ![Package icon](images/elements/event_condition.svg) | Conditional event | - |
+| ![Package icon](images/elements/event_error.svg) | Error event | - |
+| ![Package icon](images/elements/event_message.svg) | Message event | - |
+| ![Package icon](images/elements/event_signal.svg) | Signal event | - |
+| ![Package icon](images/elements/event_timer.svg) | Timer event | - |
+|||
+| ![Package icon](images/elements/relationship.svg) | Relationship | - |
+| ![Package icon](images/elements/aggregation.svg) | Aggregation | - |
+| ![Package icon](images/elements/composition.svg) | Composition | - |
+| ![Package icon](images/elements/eventrelation.svg) | Create/Destroy relation | - |
+| ![Package icon](images/elements/fulfillment.svg) | Fulfillment | - |
+| ![Package icon](images/elements/inheritance.svg) | Inheritance | - |
 
 ## Sidebar
 
