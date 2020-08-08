@@ -1,7 +1,7 @@
 In the package `io.framed.exporter` you'll find a CromExporter that exports a FRaMED.io project to [CROM](https://github.com/Eden-06/CROM).
 Here, [crossecore](https://github.com/crossecore/ecore-typescript) is used as the Ecore TypeScript/JavaScript library. Also, CROM code has been generated with the [crossecore-generator](https://github.com/crossecore/crossecore-generator) and has been transpiled to JavaScript, bundled and released [here](https://github.com/redalertexpert/CROM.js).
 
-# Functionality
+## Functionality
 
 The CromExporter works in a way, that the FRaMED.io project tree is traversed, while equivalent CROM ModelElements are created. 
 
