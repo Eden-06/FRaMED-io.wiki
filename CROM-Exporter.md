@@ -15,7 +15,7 @@ Some ModelElements either have a Type or use ModelElements that have Types, so t
 
 Therefore, the three of the ModelElements will be traversed two times and afterwards all Relations are traversed.
 
-## Modeltransformation
+## Model Transformation
 
 Each FRaMED.io ModelElement is transformed into a CROM ModelElement. However, the model of FRaMED.io and plain CROM are different. The following table compares both models and show the differences.
 
