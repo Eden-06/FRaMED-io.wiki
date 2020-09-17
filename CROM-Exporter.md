@@ -79,3 +79,9 @@ CROM.js has been added to the `index.html` of FRaMED.io to make the code availab
 > !! Dukat is still somehow in beta state and therefore contains some bugs. The Dukat-generated definitions may be wrong in parts of the code that hasn't been executed yet. If you plan to extend the functionality, please be aware that those definitions may produce errors and then have to be debugged manually (e.g. via the browser JS developer console).
 >
 > Another problem here is, that the Kotlin code needs to mirror the JavaScript structures instead of the TypeScript structures, a fact, that can lead to strange things. E.g. prototype objects, as they are in JS, have to be faked in Kotlin (as you can see in the `InternalFactoryImpl` class). Also, to call some constructors from JS, they instantiated objects have to be inner classes of the class they are called from (so, the `XmiResource` class is an inner class of `CromJs`). If you have better solutions for those problems: Feel free to contribute! :)
+
+When a new version of CROM.js is needed (either because CrossEcore is updated, new features are wanted or because of bugfixing of the bundling with webpack) please follow these steps to update CROM.js:
+1. Re-bundle CROM.js with this tutorial [here](https://github.com/redalertexpert/CROM.js/wiki/HowTo-bundle-CrossEcore-and-CrossEcore-generated-code-with-Webpack)
+2. Copy the `crom.js` file in the `dist` folder (that has been generated in Step 1) to the CROM.js repository folder into `src/main/resources/external/public`
+3. If needed: Regenerate the Kotlin declarations from the CROM.js type definitions (can be found in the `dist/out-tsc` directory of the CROM.js repository) or manipulate them by hand. ATTENTION: Only replace those, that have actually changed because Dukat will generate errors, that have been fixed by hand beforehand.
+4. Use the code 😄
