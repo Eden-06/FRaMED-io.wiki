@@ -1,0 +1,12 @@
+@startuml
+set namespaceSeparator none
+namespace io.framed.exporter.crom {
+    class Model
+}
+namespace io.framed {
+    class Project
+}
+ProjectTreeVisitor <|-- CromExporter
+ProjectTreeVisitor --> Project : traverse
+CromExporter --> Model: creates
+@enduml
