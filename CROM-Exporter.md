@@ -32,11 +32,11 @@ Each FRaMED.io ModelElement is transformed into a CROM ModelElement. The followi
 
 # For Developers
 
-The CromExporter works in a way, that the FRaMED.io project tree is traversed, while equivalent CROM ModelElements are created. The traversal itself has been abstracted through the abstract `ProjectTreeVisitor`, that only handles the traversal elements. This `ProjectTreeVisitor` has been implemented by a `CromExporter` class, that only manages the model transformation. So, traversal and model transformation are implemented independently and can be replaced. 
+The CromExporter works in a way, that the FRaMED.io project tree is traversed, while equivalent CROM ModelElements are created. The traversal itself has been abstracted through the abstract `ProjectTreeVisitor`, that only handles the traversal elements. This `ProjectTreeVisitor` has been implemented by a `CromExporter` class, that only manages the model transformation. So, traversal and model transformation are implemented independently and can be replaced.
 
 Class diagram of the exporter:
 
-![CROM Exporter class diagram](https://user-images.githubusercontent.com/12140954/93531052-e85e3c80-f93e-11ea-93dc-fc439c47d51b.png)
+![CROM Exporter class diagram](https://raw.githubusercontent.com/wiki/Eden-06/FRaMED-io/images/crom-exporter-class-diagram.png)
 
 ## Traversal
 
