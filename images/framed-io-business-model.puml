@@ -1,0 +1,119 @@
+@startuml 
+hide circle
+skinparam shadowing false
+skinparam monochrome true
+skinparam classAttributeIconSize 0
+skinparam nodesep 30
+skinparam ranksep 25
+scale 1.5
+
+'Class Diagram Model Framed.io
+
+class Aggregation {
+ -sourceCardinality: int
+ -targetCardinality: int
+}
+
+class Composition {
+ -sourceCardinality: int
+ -targetCardinality: int
+}
+
+class Inheritance {
+ -sourceCardinality: int
+ -targetCardinality: int
+}
+
+class Relationship {
+ -sourceCardinality: int
+ -targetCardinality: int
+}
+
+class Attribute {
+    -type: String
+}
+
+class Method {
+    -type: String
+}
+
+enum EventType {
+    STANDARD
+    TIMER
+    MESSAGE
+    ERROR
+    CONDITION
+    SIGNAL
+}
+
+class Metadata {
+    -creationData: Date
+    -modifiedDate: Date
+    -author: String
+}
+
+class Parameter {
+    -type: String
+}
+
+class ReturnEvent {
+    -desc: String
+}
+
+class RoleType {
+    -occurrenceConstraint: String
+
+}
+
+
+ModelElement <|-- Attribute
+ModelElement <|-- Method
+ModelElement <|-- Compartment
+ModelElement <|--- Class
+ModelElement <|--- Event
+ModelElement <|--- Parameter
+ModelElement <|--- ReturnEvent
+ModelElement <|--- RoleType
+ModelElement <|-- Scene
+ModelElement <|-right- ModelElementMetadata
+ModelElement <|-up-- ModelConnection
+
+ModelElementMetadata <|-- Package
+
+ModelConnection <|-up- Relationship
+ModelConnection <|-up- Aggregation
+ModelConnection <|-up- Composition
+ModelConnection <|-up-- CreateRelationship
+ModelConnection <|-up-- DestroyRelationship
+ModelConnection <|-up-- Fulfillment
+ModelConnection <|-up- Inheritance
+
+
+ModelConnection o-down-- "2..*" ModelElement
+
+Class *-up- "*" Attribute
+Class *-up- "*" Method
+
+Connections *-right-- "*" ModelConnection
+
+Compartment *-- "*" Attribute
+Compartment *-- "*" Method
+Compartment *-up- "*" ModelElement
+
+Event *-- "1" EventType
+
+Package *-- "*" ModelElement
+
+Method *-- "*" Parameter
+
+ModelElementMetadata *-- Metadata
+
+ReturnEvent *-- "1" EventType
+
+RoleType *-up- "*" Attribute
+RoleType *-up- "*" Method
+
+Scene *--  "*" Attribute
+Scene *-up- "*" ModelElement
+
+@enduml
