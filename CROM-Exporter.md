@@ -2,9 +2,32 @@ In the package `io.framed.exporter` you'll find a CromExporter that exports a FR
 Here, [crossecore](https://github.com/crossecore/ecore-typescript) is used as the Ecore TypeScript/JavaScript library. Also, CROM code has been generated with the [crossecore-generator](https://github.com/crossecore/crossecore-generator) and has been transpiled to JavaScript, bundled and released here as [CROM.js](https://github.com/redalertexpert/CROM.js).
 
 # For Users
+
 The CROM exporter implements a model transformation, that maps the model of FRaMED.io to the CROM metamodel via a transformation table.
 
 Currently, the implementation of an XMI export is still missing. CROM serialization to XMI is still under development and the CROM model is only printed to the developer console.
+
+
+
+# For Developers
+
+The CromExporter works in a way, that the FRaMED.io project tree is traversed, while equivalent CROM ModelElements are created. The traversal itself has been abstracted through the abstract `ProjectTreeVisitor`, that only handles the traversal elements. This `ProjectTreeVisitor` has been implemented by a `CromExporter` class, that only manages the model transformation. So, traversal and model transformation are implemented independently and can be replaced.
+
+Class diagram of the exporter:
+
+![CROM Exporter class diagram](https://raw.githubusercontent.com/wiki/Eden-06/FRaMED-io/images/crom-exporter-class-diagram.png)
+
+## Traversal
+
+Some ModelElements either have a Type or use ModelElements that have Types, so those Types have to be initialized beforehand. The CromExporter ensures exactly that by splitting traversal in three phases. Below, there is a table that shows the mapping of the ModelElements to the traversal phases.
+
+| Phase            | Traversed Elements       |
+|------------------|--------------------------|
+| 1: Types         | - Compartment <br>- Class <br>- Connections<br>- Event<br>- Package<br>- ReturnEvent<br>- RoleType<br>- Scene |
+| 2: TypedElements | - Attribute<br>- Method<br>- Parameter<br>|
+| 3: Connections | - Aggregation<br>- Composition<br>- CreateRelationship<br>- DestroyRelationship<br>- Fulfillment<br>- Inheritance<br>- Relationship|
+
+Therefore, the three of the ModelElements will be traversed two times and afterwards all Relations are traversed.
 
 ## Model Transformation
 
@@ -29,29 +52,6 @@ Each FRaMED.io ModelElement is transformed into a CROM ModelElement. The followi
 | CreateRelationship  | -           |                                                                                                                                                                 |
 | DestroyRelationship | -           |                                                                                                                                                                 |
 | Fulfillment         | Fulfillment | In CROM: only between RoleTypes and RigidTypes (DataType, CompartmentType, NaturalType). In FRaMED.io, this is not enforced, so incompatibilities may occur. |
-
-# For Developers
-
-The CromExporter works in a way, that the FRaMED.io project tree is traversed, while equivalent CROM ModelElements are created. The traversal itself has been abstracted through the abstract `ProjectTreeVisitor`, that only handles the traversal elements. This `ProjectTreeVisitor` has been implemented by a `CromExporter` class, that only manages the model transformation. So, traversal and model transformation are implemented independently and can be replaced.
-
-Class diagram of the exporter:
-
-![CROM Exporter class diagram](https://raw.githubusercontent.com/wiki/Eden-06/FRaMED-io/images/crom-exporter-class-diagram.png)
-
-## Traversal
-
-Some ModelElements either have a Type or use ModelElements that have Types, so those Types have to be initialized beforehand. The CromExporter ensures exactly that by splitting traversal in three phases. Below, there is a table that shows the mapping of the ModelElements to the traversal phases.
-
-| Phase            | Traversed Elements       |
-|------------------|--------------------------|
-| 1: Types         | - Compartment <br>- Class <br>- Connections<br>- Event<br>- Package<br>- ReturnEvent<br>- RoleType<br>- Scene |
-| 2: TypedElements | - Attribute<br>- Method<br>- Parameter<br>|
-| 3: Connections | - Aggregation<br>- Composition<br>- CreateRelationship<br>- DestroyRelationship<br>- Fulfillment<br>- Inheritance<br>- Relationship|
-
-Therefore, the three of the ModelElements will be traversed two times and afterwards all Relations are traversed.
-
-
-## Model Transformation
 
 In each traversal phase and for each traversed element, the equivalent CROM elements are created according to the transformation table, that is displayed above.
 
