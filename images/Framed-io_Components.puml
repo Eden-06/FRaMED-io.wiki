@@ -1,0 +1,37 @@
+@startuml Framed-io_Components
+
+skinparam monochrome true
+scale 3508*2480
+skinparam nodesep 60
+skinparam ranksep 60
+
+[Model]
+[Linker]
+
+Model -d- DomainModel
+Linker -l- ModelLinker
+
+Linker -r-( DomainModel
+
+package "Framework" {
+    [Pictogram] 
+    [Render]
+    [View]
+    [Application]
+    [Controller]
+
+    Render -d- HTMLVisualization
+    Pictogram -r- ModelVisualization
+    View -d- Visual
+    Controller -l- ControllerManager
+
+    Application -r-( HTMLVisualization
+    Application -d-( ControllerManager
+    Application -l-( Visual
+    Render -d-( ModelVisualization
+    Linker -l-( ModelVisualization
+    Controller -d-( ModelLinker
+}
+
+
+@enduml

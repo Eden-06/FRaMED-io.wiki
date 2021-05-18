@@ -1,0 +1,473 @@
+@startuml Framed-io_Pictogram_Classes
+
+skinparam monochrome true
+scale 3508*2480
+
+skinparam nodesep 10
+skinparam ranksep 20
+
+class Layer {
+  LayerData get(id: Long, picto: Pictogram)
+  Boolean contrains(id: Long)
+  Set<Long> ids()
+}
+
+' Pictogramm class tree
+
+abstract Pictogram {
+    Long id
+    Boolean hasSideBar
+    Boolean hasContextMenu
+    Boolean ignoreLabels
+    EventHandler<SidebarEvent> onSidebar
+    EventHandler<ContextEvent> onContextMenu
+
+    String data(String name)
+    Unit import(LayerData layerData)
+    LayerData export()
+}
+
+Pictogram <|---- Shape
+Pictogram <|-- Connection
+
+Pictogram ..> SidebarEvent
+Pictogram ..> ContextEvent
+Pictogram ..> LayerData
+
+Pictogram -l[hidden]-> ViewModel
+
+Pictogram "1" *-- Layer : layer
+Pictogram "*" o--- Label : labels
+
+
+class Shape {
+    {static} Dimension dimension(Shape shape)
+    {static} Point point(Shape shape)
+
+    Boolean autosize
+    Double height
+    Double left
+    Double leftOffset
+    Boolean resizeable
+    Double top
+    Double topOffset
+    Boolean visible
+    Double width
+}
+
+Shape --- Style : style
+Shape "0..1" o-- BoxShape : parent
+
+class Connection {
+    {static} Connection connection(ConnectionLinker<*> connectionLinker, Property<Long> source, Property<Long> target, Connection init)
+    EventHandler<Unit> onStyleChange
+    Long source
+    Long target
+}
+
+Connection  o-- "0..1" ConnectionEnd : sourceStyle
+Connection  o-- "0..1" ConnectionEnd : targetStyle
+
+Connection *---- ConnectionLine : lines
+
+class BoxShape {
+    {static} BoxShape boxShape(BoxShape boxShape, Position position, Long id, BoxShape init)
+    {static} BoxShape boxShape(Linker<*, *> linker, Position position, Long id, BoxShape init)
+    Boolean ignore
+    EventHandler<Unit> onAction
+    EventHandler<Shape> onAdd
+    EventHandler<Unit> onAutoSize
+    EventHandler<SHape> onRemove
+    EventHandler<Unit> onRender
+
+    Unit add(Shape)
+    Unit autoSize(Boolean)
+    Unit clean()
+    Double leftOffset(Shape)
+    Unit minusAssign(Shape)
+    Unit plusAssign(Shape)
+    Unit remove(Shape)
+    Unit render()
+    Unit stopRender()
+    Double topOffset(Shape)
+    Unit unaryPlus(Shape)
+}
+
+Shape <|-- BoxShape
+BoxShape +-- Position
+
+BoxShape *-- Position : position
+BoxShape "*" o-- Shape : shapes
+
+enum Position {
+    ABSOLUTE
+    HORIZONTAL
+    VERTICAL
+    BORDER
+}
+
+class IconShape {
+    {static} IconShape iconShape(BoxShape boxShape, ReadOnlyProperty<Icon> property)
+    {static} IconShape iconShape(Linker<*, *> linker, ReadOnlyProperty<Icon> property, Long id, IconShape init)
+    ReadOnlyProperty<String> property
+}
+Shape <|-- IconShape
+
+class TextShape {
+    {static} TextShape textShape(BoxShape boxShape, ReadOnlyProperty<String> property, List<String> autocomplete, TextShape init)
+    {static} TextShape textShape(Linker<*, *> linker, ReadOnlyProperty<String> property, List<String> autocomplete, TextShape init)
+    List<String> autocomplete
+    ReadOnlyProperty<String> property
+}
+Shape <|-- TextShape
+
+' Border class
+
+class Border {
+    {static} Double DEFAULT_WIDTH
+    {static} Border border(Style style, Border init)
+
+    Boolean double
+    Boolean leftDoubleBar
+    Box<Color> color
+    Box<Double> position
+    Box<Double> width
+}
+
+Border ..> Box
+Border -- BorderStyle : style
+Border +-- BorderStyle
+
+enum BorderStyle {
+    SOLID
+    DASHED
+    NONE
+}
+
+' Other classes
+
+
+class Label {
+    List<String> autocomplete
+    Optional<String> id
+    Property<Double> leftProperty
+    Property<Double> positionProperty
+    Property<String> textProperty
+    Property<Double> topProperty
+}
+
+class SidebarEvent {
+}
+SidebarEvent --> Pictogram : target
+
+class LayerData {
+
+    Property<String> data(String)
+    LayerData export()
+    Unit import(LayerData)
+    Unit move(Double, Double)
+
+    Property<Boolean> autosizeProperty
+    Property<Double> heightProperty
+    Property<List<Label>> labelsProperty
+    Property<Double> leftProperty
+    Property<Double> topProperty
+    Property<Double> widthProperty
+    Map<String, Property<String>> propertyMap
+}
+
+class Style {
+    Box<Double> padding
+    Boolean strechHeigth
+    Boolean topNotch
+    Boolean notch
+}
+
+Style -- "0..1" Paint : background
+Style -- "0..1" Border : border
+
+class Box <T> {
+    {static} Box<T> box(all: T)
+    {static} Box<T> box(vertical: T, horizontal: T)
+    {static} Box<T> box(top: T, right: T, bottom: T, left: T)
+
+    T bottom
+    T left
+    T right
+    T top
+}
+
+class ConnectionEnd {
+    {static} connectionEnd(ConnectionEnd init)
+
+    Double foldback
+    Int length
+    Int width
+}
+
+ConnectionEnd *-- PaintStyle : paintStyle
+
+class ContextEvent {
+    Point diagram
+    Point position
+}
+ContextEvent --> Pictogram : target
+
+interface ViewModelHandler {
+    Boolean canConnectionCreate(Long, Long)
+    Boolean canConnectionStart(Long)
+    Boolean canDropShape(Long, Long)
+    Unit copy(List<Long>)
+    Unit createConnection(Long, Long)
+    Unit cut(List<Long>)
+    Unit delete(List<Long>)
+    Unit dropShape(Long, Long)
+    Boolean isColonizable(Long)
+    List<Long> paste(Long?, Pictogram?)
+}
+
+class Layer {
+    Boolean contains(Long)
+    LayerData get(Optional<Long>, Pictogram)
+    Set<Long> ids
+}
+
+class ViewModel {
+    Unit minusAssign(Connection)
+    Unit plusAssign(Connection)
+    EventHandler<Connection> onConnectionAdd
+    EventHandler<Connection> onConnectionRemove
+    EventHandler<Unit> onLayerChange
+}
+
+ViewModel ..> Layer
+ViewModel "*" -- Connection: connections
+ViewModel "1" o---- BoxShape : container
+ViewModel "1" *-- ViewModelHandler : handler
+
+class ElementInfo {
+    String name
+    Icon icon
+}
+
+class PaintStyle {
+    {static} PaintStyle paintStyle(PaintStyle init)
+    {static} PaintStyle paintStyle(ConnetctionEnd connectionEnd, PaintStyle init)
+    Int[] dashArray
+    Int dashOffset
+    Int outlineWidth
+    Int strokeWidth
+}
+
+PaintStyle *-- Color : fill
+PaintStyle *-- Color : outlineStroke
+PaintStyle *-- Color : stroke
+
+
+' Connection Line class
+
+class ConnectionLine {
+    {static} ConnectionLine line(Connection connection, Type type, PaintStyle init)
+}
+
+ConnectionLine *-- PaintStyle : paintStyle
+ConnectionLine *-- Type : type
+ConnectionLine +-- Type
+
+enum Type {
+    STRAIGHT
+    RECTANGLE
+}
+
+' Paint class tree
+
+interface Paint {
+   {abstract}  String toCss()
+}
+
+class Color {
+    {static} Color TRANSPARENT
+    {static} Color parse( String color )
+    {static} Color color (Int red, Int green, Int blue)
+    {static} Color color (String colorString)
+    Color (Int red, Int green, Int blue)
+    Double alpha
+    Int blue
+    Int red
+    Int green
+
+    String toCss()
+}
+Paint <|.. Color
+
+class LinearGradient {
+    {static} LinearGradient linearGradient (String direction, LinearGradient init)
+    add(Color color, Double stop)
+    String direction
+    List<Pair<Color, Double>> colorStops
+
+    String toCss()
+}
+Paint <|.. LinearGradient
+LinearGradient ..> Color
+
+@enduml
+
+@startuml Framed-io_Pictogram_Classes_Reduced
+
+skinparam monochrome true
+scale 3508*2480
+
+skinparam nodesep 40
+skinparam ranksep 50
+
+class Layer {
+}
+
+' Pictogramm class tree
+
+abstract Pictogram {
+}
+
+Pictogram <|---- Shape
+Pictogram <|-- Connection
+
+Pictogram ..> SidebarEvent
+Pictogram ..> ContextEvent
+Pictogram ..> LayerData
+
+Pictogram -l[hidden]-> ViewModel
+
+Pictogram "1" *-- Layer : layer
+Pictogram "*" o--- Label : labels
+
+
+class Shape {
+}
+
+Shape --- Style : style
+Shape "0..1" o-- BoxShape : parent
+
+class Connection {
+}
+
+Connection  o-- "0..1" ConnectionEnd : sourceStyle
+Connection  o-- "0..1" ConnectionEnd : targetStyle
+
+Connection *---- ConnectionLine : lines
+
+class BoxShape {
+}
+
+Shape <|-- BoxShape
+BoxShape +-- Position
+
+BoxShape *-- Position : position
+BoxShape "*" o-- Shape : shapes
+
+enum Position {
+}
+
+class IconShape {
+}
+Shape <|-- IconShape
+
+class TextShape {
+}
+Shape <|-- TextShape
+
+' Border class
+
+class Border {
+}
+
+Border ..> Box
+Border -- BorderStyle : style
+Border +-- BorderStyle
+
+enum BorderStyle {
+}
+
+' Other classes
+
+
+class Label {
+}
+
+class SidebarEvent {
+}
+SidebarEvent --> Pictogram : target
+
+class LayerData {
+}
+
+class Style {
+}
+
+Style -- "0..1" Paint : background
+Style -- "0..1" Border : border
+
+class Box <T> {
+}
+
+class ConnectionEnd {
+}
+
+ConnectionEnd *-- PaintStyle : paintStyle
+
+class ContextEvent {
+}
+ContextEvent --> Pictogram : target
+
+interface ViewModelHandler {
+}
+
+class Layer {
+}
+
+class ViewModel {
+}
+
+ViewModel ..> Layer
+ViewModel "*" -- Connection: connections
+ViewModel "1" o---- BoxShape : container
+ViewModel "1" *-- ViewModelHandler : handler
+
+class ElementInfo {
+}
+
+class PaintStyle {
+}
+
+PaintStyle *-- Color : fill
+PaintStyle *-- Color : outlineStroke
+PaintStyle *-- Color : stroke
+
+
+' Connection Line class
+
+class ConnectionLine {
+}
+
+ConnectionLine *-- PaintStyle : paintStyle
+ConnectionLine *-- Type : type
+ConnectionLine +-- Type
+
+enum Type {
+}
+
+' Paint class tree
+
+interface Paint {
+}
+
+class Color {
+}
+Paint <|.. Color
+
+class LinearGradient {
+}
+Paint <|.. LinearGradient
+LinearGradient ..> Color
+
+@enduml
