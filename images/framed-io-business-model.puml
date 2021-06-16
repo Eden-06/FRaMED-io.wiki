@@ -69,6 +69,7 @@ class RoleType {
 ModelElement <|-- Attribute
 ModelElement <|-- Method
 ModelElement <|-- Compartment
+ModelElement <|-- RoleGroup
 ModelElement <|--- Class
 ModelElement <|--- Event
 ModelElement <|--- Parameter
@@ -99,6 +100,7 @@ Connections *-right-- "*" ModelConnection
 Compartment *-- "*" Attribute
 Compartment *-- "*" Method
 Compartment *-up- "*" ModelElement
+RoleGroup *-up- "*" ModelElement
 
 Event *-- "1" EventType
 
