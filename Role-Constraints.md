@@ -24,15 +24,15 @@ This section describes how to create and use role constraints and role groups in
 Riehle role constraints can be created between all role types and role groups and other role types or role groups that are within the same compartment or scene.
 
 1. To create such a role constraint, the add button next to the shape of the source is used.
-![Role constraints Tut 1](https://raw.githubusercontent.com/wiki/Eden-06/FRaMED-io/tutorial/role_constraints_1.png)
+![Role constraints Tut 1](https://raw.githubusercontent.com/wiki/Eden-06/FRaMED-io/images/tutorial/role_constraints_1.png)
 2. After clicking the add button, the cursor will turn into a drawing line.
 Drag this line to the target shape.
 3. Upon release a selection wheel will show up to allow you to select the connection you want to draw. The role constraints are only available as selection here if the source and target are either role types or role groups.
-![Role constraints Tut 2](https://raw.githubusercontent.com/wiki/Eden-06/FRaMED-io/tutorial/role_constraints_2.png)
+![Role constraints Tut 2](https://raw.githubusercontent.com/wiki/Eden-06/FRaMED-io/images/tutorial/role_constraints_2.png)
 4. Select the constraint you plan to use.
-![Role constraints Tut 3 RP](https://raw.githubusercontent.com/wiki/Eden-06/FRaMED-io/tutorial/role_constraints_3_rp.png)
-![Role constraints Tut 3 RI](https://raw.githubusercontent.com/wiki/Eden-06/FRaMED-io/tutorial/role_constraints_3_ri.png)
-![Role constraints Tut 3 RE](https://raw.githubusercontent.com/wiki/Eden-06/FRaMED-io/tutorial/role_constraints_3_re.png)
+![Role constraints Tut 3 RP](https://raw.githubusercontent.com/wiki/Eden-06/FRaMED-io/images/tutorial/role_constraints_3_rp.png)
+![Role constraints Tut 3 RI](https://raw.githubusercontent.com/wiki/Eden-06/FRaMED-io/images/tutorial/role_constraints_3_ri.png)
+![Role constraints Tut 3 RE](https://raw.githubusercontent.com/wiki/Eden-06/FRaMED-io/images/tutorial/role_constraints_3_re.png)
 After clicking the button, the connection will be drawn.
 
 Role constraints can be deleted by right clicking on the connection in the editor and then clicking the delete button in the context menu.
@@ -43,7 +43,7 @@ Role groups can be create in all situations where role types can be created.
 
 1. Right click inside the shape the role group should be created in.
 A context menu should pop up.
-![Role constraints Tut 3 RE](https://raw.githubusercontent.com/wiki/Eden-06/FRaMED-io/tutorial/role_group_card.png)
+![Role constraints Tut 3 RE](https://raw.githubusercontent.com/wiki/Eden-06/FRaMED-io/images/tutorial/role_group_card.png)
 If a role group can created in the shape you selected, the `Create role group` menu entry will be present.
 2. Click on the `Create role group` entry.
 This should create the role group.
@@ -52,7 +52,7 @@ Other role groups and role types can be dragged inside a role group.
 If the dragged element had connection, a pop-up window will show asking how to handle these connections.
 
 When right clicking in a unoccupied space in a role group, a context menu will show.
-![Role constraints Tut 3 RE](https://raw.githubusercontent.com/wiki/Eden-06/FRaMED-io/tutorial/role_group_ex_cm.png)
+![Role constraints Tut 3 RE](https://raw.githubusercontent.com/wiki/Eden-06/FRaMED-io/images/tutorial/role_group_ex_cm.png)
 It allows for three operations:
 
 1. Create a role type in this role group.
@@ -60,7 +60,7 @@ It allows for three operations:
 3. Delete the role group and all its child elements.
 
 The name and cardinality of the role group can be edited by left clicking on the name or cardinality field at the top of the role group.
-![Role constraints Tut 3 RE](https://raw.githubusercontent.com/wiki/Eden-06/FRaMED-io/tutorial/role_group_card.png)
+![Role constraints Tut 3 RE](https://raw.githubusercontent.com/wiki/Eden-06/FRaMED-io/images/tutorial/role_group_card.png)
 Other ways to change these is by using the editor sidebar.
 
 ## Information for Developers
